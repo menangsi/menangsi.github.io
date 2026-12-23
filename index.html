@@ -260,20 +260,68 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         
-        <!-- Kolom Foto dengan Bingkai Etnik -->
+        <!-- Kolom Foto dengan Bingkai Etnik (Slider Otomatis + Tombol & Indikator) -->
         <div class="lg:col-span-5">
           <div class="relative">
             <div class="absolute -inset-3 rounded-2xl border-2 border-tapis-gold/40 translate-x-2 translate-y-2 pointer-events-none"></div>
-            <!-- GANTI FOTO TENTANG KAMI DI SINI -->
-            <img
-              src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=900&q=80"
-              alt="Pengrajin Masyarakat Adat Keratuan Menangsi Lampung Selatan"
-              onerror="this.src='https://placehold.co/800x950/5C3A21/FAF6F0?text=Pengrajin+Keratuan+Menangsi'"
-              class="relative w-full h-[420px] sm:h-[480px] object-cover rounded-2xl shadow-xl"
-            />
-            <div class="absolute bottom-4 left-4 right-4 bg-wood-dark/90 backdrop-blur-md text-ivory p-4 rounded-xl border border-tapis-gold/40">
-              <p class="font-serif text-sm sm:text-base font-semibold text-tapis-light">“Piil Pesenggiri dalam Setiap Karya”</p>
-              <p class="text-xs text-ivory/80 mt-1">Menjaga kehormatan tradisi leluhur Lampung Selatan melalui ketekunan berkarya.</p>
+            <div id="about-slider" class="relative w-full h-[420px] sm:h-[480px] overflow-hidden rounded-2xl shadow-xl bg-wood-dark border border-tapis-gold/30" onmouseenter="pauseAboutSlider(true)" onmouseleave="pauseAboutSlider(false)">
+              <div id="about-slider-track" class="flex h-full transition-transform duration-700 ease-out">
+                <div class="relative min-w-full h-full shrink-0">
+                  <img
+                    src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=900&q=80"
+                    alt="Pengrajin Masyarakat Adat Keratuan Menangsi Lampung Selatan"
+                    onerror="this.src='https://placehold.co/800x950/5C3A21/FAF6F0?text=Pengrajin+Keratuan+Menangsi'"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="relative min-w-full h-full shrink-0">
+                  <img
+                    src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=900&q=80"
+                    alt="Sulaman Benang Emas Tapis Lampung"
+                    onerror="this.src='https://placehold.co/800x950/7C221E/FAF6F0?text=Kain+Tapis+Lampung'"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="relative min-w-full h-full shrink-0">
+                  <img
+                    src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=80"
+                    alt="Kriya Anyaman dan Ukiran Keratuan Menangsi"
+                    onerror="this.src='https://placehold.co/800x950/2B1610/E7C15A?text=Kriya+Keratuan+Menangsi'"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+
+              <!-- Tombol Navigasi Slide -->
+              <button
+                type="button"
+                onclick="moveAboutSlide(-1)"
+                aria-label="Foto sebelumnya"
+                class="absolute top-3 left-3 z-10 w-9 h-9 rounded-full bg-wood-dark/75 hover:bg-tapis-maroon text-ivory border border-tapis-gold/45 flex items-center justify-center transition-colors cursor-pointer"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+              </button>
+              <button
+                type="button"
+                onclick="moveAboutSlide(1)"
+                aria-label="Foto berikutnya"
+                class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-wood-dark/75 hover:bg-tapis-maroon text-ivory border border-tapis-gold/45 flex items-center justify-center transition-colors cursor-pointer"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </button>
+
+              <!-- Indikator Titik Slide -->
+              <div id="about-slider-dots" class="absolute bottom-24 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2 bg-wood-dark/65 backdrop-blur-xs px-3 py-1.5 rounded-full border border-tapis-gold/35">
+                <button type="button" onclick="goToAboutSlide(0)" aria-label="Slide 1" class="about-dot w-2.5 h-2.5 rounded-full bg-tapis-gold transition-all cursor-pointer"></button>
+                <button type="button" onclick="goToAboutSlide(1)" aria-label="Slide 2" class="about-dot w-2.5 h-2.5 rounded-full bg-ivory/45 hover:bg-ivory/80 transition-all cursor-pointer"></button>
+                <button type="button" onclick="goToAboutSlide(2)" aria-label="Slide 3" class="about-dot w-2.5 h-2.5 rounded-full bg-ivory/45 hover:bg-ivory/80 transition-all cursor-pointer"></button>
+              </div>
+
+              <!-- Caption Bawah -->
+              <div class="absolute bottom-4 left-4 right-4 z-10 bg-wood-dark/90 backdrop-blur-md text-ivory p-4 rounded-xl border border-tapis-gold/40">
+                <p id="about-slide-title" class="font-serif text-sm sm:text-base font-semibold text-tapis-light">“Piil Pesenggiri dalam Setiap Karya”</p>
+                <p id="about-slide-desc" class="text-xs text-ivory/80 mt-1">Menjaga kehormatan tradisi leluhur Lampung Selatan melalui ketekunan berkarya.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -812,7 +860,11 @@
       // 5. LINK CSV GOOGLE SHEETS (DATABASE PRODUK):
       //    Di Google Sheets: File -> Bagikan -> Publikasikan ke web -> pilih sheet & format CSV (.csv)
       //    Tempel link CSV di dalam tanda kutip di bawah ini. Jika dikosongkan, web memakai data cadangan di bawah.
-      googleSheetsCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrAEfFAPSuVC63aAe6vhY2LUu06lnyuHeKM7uH46-dJN-cNIQskQ2BO2-0PeAk2r-wokpNWWliVXDX/pub?gid=0&single=true&output=csv"
+      googleSheetsCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrAEfFAPSuVC63aAe6vhY2LUu06lnyuHeKM7uH46-dJN-cNIQskQ2BO2-0PeAk2r-wokpNWWliVXDX/pub?gid=0&single=true&output=csv",
+
+      // 6. LINK CSV GOOGLE SHEETS (SLIDER FOTO BAGIAN TENTANG KAMI):
+      //    Buat tab/sheet baru (misal: "tentang_slider"), publikasikan sebagai CSV (.csv), lalu tempel URL-nya di sini.
+      aboutSliderCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ_d1ySkttabSG2M9dUjSvXH9N61KrH7SJ2odm88DfQAB2O0NLRclZfMwh6_BlpwzRMN7b1Zjckv_D9/pub?gid=0&single=true&output=csv"
     };
 
     /**
@@ -1458,8 +1510,185 @@
       }, 2600);
     }
 
+
+    // =========================================================================
+    // SLIDER FOTO BAGIAN TENTANG KAMI (DARI GOOGLE SHEETS CSV + FALLBACK LOKAL)
+    // =========================================================================
+    const ABOUT_SLIDES = [
+      {
+        order: 1,
+        image: "https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=900&q=80",
+        alt: "Pengrajin Masyarakat Adat Keratuan Menangsi Lampung Selatan",
+        title: "“Piil Pesenggiri dalam Setiap Karya”",
+        desc: "Menjaga kehormatan tradisi leluhur Lampung Selatan melalui ketekunan berkarya."
+      },
+      {
+        order: 2,
+        image: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=900&q=80",
+        alt: "Sulaman Benang Emas Tapis Lampung",
+        title: "Sulaman Benang Emas Tapis Lampung",
+        desc: "Motif tradisional yang disulam tangan penuh ketelitian oleh pengrajin Keratuan Menangsi."
+      },
+      {
+        order: 3,
+        image: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=80",
+        alt: "Kriya Anyaman dan Ukiran Keratuan Menangsi",
+        title: "Anyaman & Ukiran Bernilai Budaya",
+        desc: "Memadukan bahan alam pilihan dengan sentuhan estetika khas Lampung Selatan."
+      }
+    ];
+    let aboutSlideIndex = 0;
+    let aboutSlideTimer = null;
+    let aboutSlidePaused = false;
+
+    function escapeAttr(str = "") {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/"/g, "&quot;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    function parseAboutSlidesCsv(csvText) {
+      const matrix = parseCsvRows(csvText);
+      if (matrix.length < 2) return [];
+
+      const headers = matrix[0].map((h) => h.toLowerCase().trim());
+      const slides = [];
+
+      for (let i = 1; i < matrix.length; i++) {
+        const cols = matrix[i];
+        const obj = {};
+        headers.forEach((h, idx) => {
+          obj[h] = cols[idx] ?? "";
+        });
+
+        const status = (obj.status || "publish").toLowerCase().trim();
+        if (status === "draft" || status === "hidden" || status === "nonaktif") continue;
+
+        const image = (obj.image || obj.foto || obj.url || "").trim();
+        if (!image) continue;
+
+        const orderNum = Number(obj.order || obj.urutan || i);
+        slides.push({
+          order: Number.isFinite(orderNum) ? orderNum : i,
+          image,
+          alt: (obj.alt || obj.title || obj.judul || "Slide Keratuan Menangsi").trim(),
+          title: (obj.title || obj.judul || "“Piil Pesenggiri dalam Setiap Karya”").trim(),
+          desc: (obj.desc || obj.deskripsi || obj.summary || "").trim()
+        });
+      }
+
+      return slides.sort((a, b) => a.order - b.order);
+    }
+
+    function renderAboutSliderDom() {
+      const track = document.getElementById("about-slider-track");
+      const dotsContainer = document.getElementById("about-slider-dots");
+      if (!track || !ABOUT_SLIDES.length) return;
+
+      track.innerHTML = ABOUT_SLIDES.map((slide) => {
+        const safeImg = escapeAttr(slide.image);
+        const safeAlt = escapeAttr(slide.alt);
+        const fallbackText = encodeURIComponent(slide.alt || "Keratuan Menangsi");
+        return `
+          <div class="relative min-w-full h-full shrink-0">
+            <img
+              src="${safeImg}"
+              alt="${safeAlt}"
+              onerror="this.src='https://placehold.co/800x950/5C3A21/FAF6F0?text=${fallbackText}'"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        `;
+      }).join("");
+
+      if (dotsContainer) {
+        dotsContainer.innerHTML = ABOUT_SLIDES.map((_, idx) => `
+          <button
+            type="button"
+            onclick="goToAboutSlide(${idx})"
+            aria-label="Slide ${idx + 1}"
+            class="about-dot w-2.5 h-2.5 rounded-full bg-ivory/45 hover:bg-ivory/80 transition-all cursor-pointer"
+          ></button>
+        `).join("");
+      }
+
+      aboutSlideIndex = 0;
+      renderAboutSlider();
+    }
+
+    function renderAboutSlider() {
+      const track = document.getElementById("about-slider-track");
+      const titleEl = document.getElementById("about-slide-title");
+      const descEl = document.getElementById("about-slide-desc");
+      const dots = document.querySelectorAll(".about-dot");
+      if (!track || !ABOUT_SLIDES.length) return;
+
+      track.style.transform = `translateX(-${aboutSlideIndex * 100}%)`;
+      const active = ABOUT_SLIDES[aboutSlideIndex] || ABOUT_SLIDES[0];
+      if (titleEl) titleEl.textContent = active.title;
+      if (descEl) descEl.textContent = active.desc;
+
+      dots.forEach((dot, idx) => {
+        if (idx === aboutSlideIndex) {
+          dot.className = "about-dot w-5 h-2.5 rounded-full bg-tapis-gold transition-all cursor-pointer";
+        } else {
+          dot.className = "about-dot w-2.5 h-2.5 rounded-full bg-ivory/45 hover:bg-ivory/80 transition-all cursor-pointer";
+        }
+      });
+    }
+
+    function goToAboutSlide(index) {
+      if (!ABOUT_SLIDES.length) return;
+      aboutSlideIndex = (index + ABOUT_SLIDES.length) % ABOUT_SLIDES.length;
+      renderAboutSlider();
+    }
+
+    function moveAboutSlide(delta) {
+      goToAboutSlide(aboutSlideIndex + delta);
+    }
+
+    function pauseAboutSlider(paused) {
+      aboutSlidePaused = paused;
+    }
+
+    function startAboutSlider() {
+      if (aboutSlideTimer) clearInterval(aboutSlideTimer);
+      aboutSlideTimer = setInterval(() => {
+        if (!aboutSlidePaused && ABOUT_SLIDES.length > 1) {
+          goToAboutSlide(aboutSlideIndex + 1);
+        }
+      }, 4200);
+    }
+
+    async function loadAboutSliderFromSheets() {
+      const url = (STORE_CONFIG.aboutSliderCsvUrl || "").trim();
+      if (!url || !url.startsWith("http")) return;
+
+      try {
+        const cacheBuster = url.includes("?") ? "&" : "?";
+        const res = await fetch(`${url}${cacheBuster}_t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+        const csvText = await res.text();
+        const loaded = parseAboutSlidesCsv(csvText);
+        if (loaded.length > 0) {
+          ABOUT_SLIDES.length = 0;
+          ABOUT_SLIDES.push(...loaded);
+          renderAboutSliderDom();
+          startAboutSlider();
+        }
+      } catch (err) {
+        console.warn("Gagal memuat slider Tentang dari Google Sheets, memakai data lokal:", err);
+      }
+    }
+
     // Jalankan Inisialisasi Saat Halaman Dimuat
     document.addEventListener("DOMContentLoaded", () => {
+      renderAboutSliderDom();
+      startAboutSlider();
+      loadAboutSliderFromSheets();
       initStoreConfig();
       renderCategoryFilters();
       renderProducts();
