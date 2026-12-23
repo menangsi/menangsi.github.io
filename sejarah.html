@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sejarah & Nilai Luhur Keratuan Menangsi — Menangsi Heritage Craft</title>
+  <meta name="description" content="Menapak jejak sejarah, falsafah adat, dan warisan kriya Masyarakat Adat Keratuan Menangsi di Kabupaten Lampung Selatan." />
+
+  <!-- Google Fonts: Playfair Display (Judul & Kutipan) & Plus Jakarta Sans (Teks Baca Nyaman) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Konfigurasi Warna & Font Selaras dengan Menangsi Heritage Craft -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF6F0',        // Krem gading hangat (nyaman di mata saat membaca panjang)
+            sand: '#F2EAE0',         // Krem pasir lembut
+            wood: {
+              DEFAULT: '#5C3A21',
+              dark: '#2B1610',       // Cokelat kayu gelap berwibawa
+              medium: '#3E2417',
+              light: '#8A5A36'
+            },
+            tapis: {
+              gold: '#C9971E',       // Kuning keemasan khas Tapis Lampung
+              bright: '#D4AF37',
+              light: '#E7C15A',
+              maroon: '#7C221E',     // Merah bata / marun tua adat
+              maroonDark: '#4D1210'
+            },
+            ink: '#2C1E16'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Ornamen Motif Pucuk Rebung / Tapis Lampung */
+    .tapis-divider {
+      height: 14px;
+      background-image: url("data:image/svg+xml,%3Csvg width='40' height='14' viewBox='0 0 40 14' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 14L10 2L20 14L30 2L40 14H36L30 7L24 14H16L10 7L4 14H0Z' fill='%23C9971E' fill-opacity='0.5'/%3E%3Ccircle cx='10' cy='11' r='1.5' fill='%237C221E'/%3E%3Ccircle cx='30' cy='11' r='1.5' fill='%237C221E'/%3E%3C/svg%3E");
+      background-repeat: repeat-x;
+      background-position: center;
+    }
+
+    /* Pola Latar Halus Bernuansa Tenun */
+    .subtle-weave {
+      background-image: radial-gradient(rgba(201, 151, 30, 0.14) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+
+    /* Motif Tapis Lampung Bertingkat/Bergerigi (Hitam, Merah Bata/Marun Tua, Kuning Keemasan)
+       Dilembutkan intensitasnya agar berpadu elegan dengan gradasi gelap dan tidak menabrak tulisan */
+    .tapis-stepped-pattern {
+      background-color: #160D0B;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='144' viewBox='0 0 192 144'%3E%3Crect width='192' height='144' fill='%23160D0B'/%3E%3Crect y='0' width='192' height='8' fill='%237C221E' fill-opacity='0.65'/%3E%3Crect y='8' width='192' height='4' fill='%23C9971E' fill-opacity='0.55'/%3E%3Cpath d='M0 12h192v18H0z' fill='%23C9971E' fill-opacity='0.5'/%3E%3Cpath d='M0 14h8v4h8v4h8v4h8v-4h8v-4h8v-4h8v4h8v4h8v4h8v-4h8v-4h8v-4h8v4h8v4h8v4h8v-4h8v-4h8v-4h8v4h8v4h8v4h8v-4h8v-4h8v-4h8v4h8v4h8v4h8v-4h8v-4h8v-4h8v4h8v4h8v4h8v-4h8v-4h8v-4h8v4h8v4h8v4h8v-4h8v-4h8v-4h8v14H0z' fill='%23140B09'/%3E%3Crect y='34' width='192' height='8' fill='%237C221E' fill-opacity='0.65'/%3E%3Crect y='42' width='192' height='30' fill='%231B100D'/%3E%3Cpath d='M0 44h24v4h-8v4h-8v4h-8zM24 44h48v4h-8v4h-8v4h-8v4h-8v-4h-8v-4h-8v-4h-8zM72 44h48v4h-8v4h-8v4h-8v4h-8v-4h-8v-4h-8v-4h-8zM120 44h48v4h-8v4h-8v4h-8v4h-8v-4h-8v-4h-8v-4h-8zM168 44h24v12h-8v-4h-8v-4h-8z' fill='%23C9971E' fill-opacity='0.55'/%3E%3Crect y='62' width='192' height='4' fill='%237C221E' fill-opacity='0.6'/%3E%3Crect y='66' width='192' height='6' fill='%23C9971E' fill-opacity='0.5'/%3E%3Crect y='76' width='192' height='6' fill='%237C221E' fill-opacity='0.6'/%3E%3Crect y='82' width='192' height='10' fill='%23140B09'/%3E%3Cpath d='M0 84h8v4h8v4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4h8v4h8v-4z' fill='%23C9971E' fill-opacity='0.52'/%3E%3Crect y='96' width='192' height='8' fill='%237C221E' fill-opacity='0.65'/%3E%3Crect y='104' width='192' height='26' fill='%231B100D'/%3E%3Cpath d='M0 106h48v4h-8v4h-8v4h-8v4h-8v-4h-8v-4h-8v-4h-8zM48 106h48v4h-8v4h-8v4h-8v4h-8v-4h-8v-4h-8v-4h-8zM96 106h48v4h-8v4h-8v4h-8v4h-8v-4h-8v-4h-8v-4h-8zM144 106h48v4h-8v4h-8v4h-8v4h-8v-4h-8v-4h-8v-4h-8z' fill='%23C9971E' fill-opacity='0.55'/%3E%3Crect y='134' width='192' height='6' fill='%237C221E' fill-opacity='0.6'/%3E%3Crect y='140' width='192' height='4' fill='%23C9971E' fill-opacity='0.5'/%3E%3C/svg%3E");
+      background-size: 192px 144px;
+      background-repeat: repeat;
+    }
+
+    /* Bayangan teks halus agar kontras tinggi dan nyaman dibaca di atas motif */
+    .hero-text-shadow {
+      text-shadow: 0 2px 14px rgba(10, 5, 4, 0.8);
+    }
+
+    /* Animasi Sampul Pembuka (Gaya Undangan Digital) */
+    #opening-cover {
+      transition: transform 1.05s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.85s ease;
+    }
+    #opening-cover.cover-opened {
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Animasi Mengambang Lembut untuk Ornamen Sampul */
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float {
+      animation: gentleFloat 4s ease-in-out infinite;
+    }
+
+    /* Efek Scroll Reveal (Muncul Perlahan Saat Digulir) */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Delay Bertingkat untuk Kartu Berdampingan */
+    .reveal-delay-1 { transition-delay: 110ms; }
+    .reveal-delay-2 { transition-delay: 220ms; }
+    .reveal-delay-3 { transition-delay: 330ms; }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #FAF6F0; }
+    ::-webkit-scrollbar-thumb { background: #C9971E; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #5C3A21; }
+  </style>
+</head>
+<body class="bg-ivory text-ink font-sans antialiased selection:bg-tapis-gold selection:text-white overflow-x-hidden">
+
+  <!-- =====================================================================
+       0. INDIKATOR PROGRES BACA (GARIS EMAS TIPIS DI ATAS LAYAR)
+       ===================================================================== -->
+  <div class="fixed top-0 left-0 right-0 h-1 z-50 bg-wood-dark/10 pointer-events-none">
+    <div id="reading-progress" class="h-full bg-gradient-to-r from-tapis-maroon via-tapis-gold to-tapis-bright w-0 transition-all duration-150"></div>
+  </div>
+
+  <!-- =====================================================================
+       1. LAYAR SAMPUL PEMBUKA INTERAKTIF (ALA UNDANGAN DIGITAL)
+       ===================================================================== -->
+  <!-- GANTI DENGAN FILE MOTIF ANDA: cb3ba79e-c341-4e24-a0e2-e7a64183a9f3.jpg -->
+  <section id="opening-cover" aria-label="Sampul Pembuka Lembaran Sejarah" class="fixed inset-0 z-50 flex items-center justify-center tapis-stepped-pattern text-ivory px-4 overflow-hidden">
+    <!-- Lapisan Motif Gambar File Lokal/Unggahan dengan opacity lembut agar motif tetap terlihat tanpa menabrak teks -->
+    <div
+      aria-hidden="true"
+      class="absolute inset-0 bg-cover bg-center opacity-20 mix-blend-soft-light pointer-events-none"
+      style="background-image: url('cb3ba79e-c341-4e24-a0e2-e7a64183a9f3.jpg');"
+    ></div>
+
+    <!-- Lapisan Gradasi Gelap Multi-Stop (#140A08 / #220E0C / #160B09) agar Teks Tetap Kontras dan Nyaman Dibaca -->
+    <div
+      aria-hidden="true"
+      class="absolute inset-0 bg-gradient-to-b from-[#140A08]/90 via-[#220E0C]/85 to-[#160B09]/95 pointer-events-none"
+    ></div>
+
+    <!-- Bingkai Garis Emas Geometris Ala Tapis Lampung -->
+    <div class="absolute inset-3 sm:inset-6 border border-tapis-gold/45 rounded-2xl pointer-events-none"></div>
+    <div class="absolute inset-5 sm:inset-8 border border-tapis-gold/20 rounded-xl pointer-events-none"></div>
+
+    <!-- Konten Tengah Sampul -->
+    <div class="relative z-10 max-w-xl mx-auto text-center px-4 py-8">
+      <!-- Logo Menangsi Heritage Craft Mengambang -->
+      <div class="animate-float inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-ivory/95 border border-tapis-gold/65 shadow-2xl mb-6 p-1.5 overflow-hidden">
+        <img
+          src="https://res.cloudinary.com/v7pmhpn0/image/upload/v1797797126/Gemini_Generated_Image_debd4c8787afa133.jpg"
+          alt="Logo Menangsi Heritage Craft"
+          onerror="this.style.display='none'"
+          class="w-full h-full object-contain rounded-xl"
+        />
+      </div>
+
+      <p class="text-xs sm:text-sm uppercase tracking-[0.25em] text-tapis-light font-semibold mb-3 hero-text-shadow">
+        Tabik Pun • Warisan Nusantara
+      </p>
+
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-4 hero-text-shadow">
+        Sejarah &amp; Nilai Luhur Keratuan Menangsi
+      </h1>
+
+      <p class="text-sm sm:text-base text-ivory/95 font-medium mb-2 hero-text-shadow">
+        Masyarakat Adat Keratuan Menangsi • Kabupaten Lampung Selatan
+      </p>
+
+      <p class="text-xs sm:text-sm text-ivory/85 max-w-md mx-auto leading-relaxed mb-8 hero-text-shadow">
+        Sebuah kisah tentang akar sejarah, falsafah hidup <em>Piil Pesenggiri</em>, dan ketekunan tangan warga adat yang melahirkan karya kriya bernilai tinggi.
+      </p>
+
+      <!-- Tombol Utama Buka Lembaran Sejarah -->
+      <div class="flex flex-col items-center gap-3">
+        <button
+          onclick="openHistoryCover()"
+          class="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-tapis-gold to-tapis-bright hover:from-tapis-light hover:to-tapis-gold text-wood-dark font-bold text-sm sm:text-base shadow-2xl transition-all duration-300 hover:scale-105 cursor-pointer"
+        >
+          <svg class="w-5 h-5 transition-transform group-hover:rotate-12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+          <span>Buka Lembaran Sejarah</span>
+        </button>
+
+        <button
+          onclick="openHistoryCover()"
+          class="text-xs text-ivory/80 hover:text-tapis-light underline underline-offset-4 transition-colors cursor-pointer"
+        >
+          Lewati / Langsung Baca
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       2. NAVIGASI ATAS (STICKY NAVBAR SATU BARIS & PRESISI)
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-wood/15 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between gap-4 h-20">
+        <a href="index.html" class="flex items-center gap-3 shrink-0 group">
+          <img
+            src="https://res.cloudinary.com/v7pmhpn0/image/upload/v1797797126/Gemini_Generated_Image_debd4c8787afa133.jpg"
+            alt="Logo Menangsi Heritage Craft"
+            onerror="this.style.display='none'"
+            class="w-10 h-10 rounded-xl object-contain shrink-0 bg-ivory/90 p-0.5 border border-tapis-gold/60 group-hover:scale-105 transition-transform"
+          />
+          <div class="whitespace-nowrap">
+            <span class="block font-serif font-bold text-base sm:text-lg text-wood-dark leading-tight tracking-tight whitespace-nowrap" id="nav-store-name">
+              Menangsi Heritage Craft
+            </span>
+            <span class="block text-[10px] uppercase tracking-wider text-tapis-maroon font-semibold whitespace-nowrap">
+              Keratuan Menangsi • Lampung
+            </span>
+          </div>
+        </a>
+
+        <nav class="hidden xl:flex items-center gap-5 text-sm font-medium text-wood-dark whitespace-nowrap">
+          <a href="index.html" class="whitespace-nowrap hover:text-tapis-maroon transition-colors">Beranda</a>
+          <a href="sejarah.html" class="whitespace-nowrap text-tapis-maroon font-semibold hover:text-wood transition-colors">Sejarah Keratuan</a>
+          <a href="berita.html" class="whitespace-nowrap hover:text-tapis-maroon transition-colors">Berita</a>
+
+          <a href="index.html#katalog" class="whitespace-nowrap hover:text-tapis-maroon transition-colors">Katalog Produk</a>
+          <a href="index.html#kontak" class="whitespace-nowrap hover:text-tapis-maroon transition-colors">Kontak</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 shrink-0">
+          <button onclick="openDirectWhatsApp()" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-wood/25 bg-sand/70 hover:bg-wood hover:text-white text-wood-dark text-xs font-semibold transition-all whitespace-nowrap cursor-pointer">
+            <svg class="w-4 h-4 text-emerald-700 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            <span class="whitespace-nowrap">Tanya Pengrajin</span>
+          </button>
+          <a href="index.html#katalog" class="p-2.5 sm:px-4 sm:py-2.5 rounded-xl bg-tapis-maroon hover:bg-tapis-maroonDark text-white shadow-md transition-all flex items-center gap-2 whitespace-nowrap">
+            <svg class="w-5 h-5 text-tapis-light shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+            <span class="hidden sm:inline text-sm font-semibold whitespace-nowrap">Katalog</span>
+          </a>
+          <button onclick="toggleMobileMenu()" aria-label="Buka Menu Navigasi" class="xl:hidden p-2.5 rounded-xl border border-wood/20 text-wood-dark hover:bg-sand shrink-0 cursor-pointer">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden xl:hidden bg-ivory border-t border-wood/15 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+      <a href="index.html" class="block py-2.5 px-3 rounded-lg hover:bg-sand font-medium text-wood-dark">Beranda</a>
+      <a href="sejarah.html" class="block py-2.5 px-3 rounded-lg bg-tapis-gold/15 font-semibold text-tapis-maroon">Sejarah Keratuan</a>
+      <a href="berita.html" class="block py-2.5 px-3 rounded-lg hover:bg-sand font-medium text-wood-dark">Berita &amp; Warta</a>
+
+      <a href="index.html#katalog" class="block py-2.5 px-3 rounded-lg hover:bg-sand font-medium text-wood-dark">Katalog Produk</a>
+      <a href="index.html#kontak" class="block py-2.5 px-3 rounded-lg hover:bg-sand font-medium text-wood-dark">Kontak</a>
+      <button onclick="reopenCover(); toggleMobileMenu();" class="w-full text-left py-2.5 px-3 rounded-lg text-xs font-semibold text-tapis-maroon hover:bg-sand">
+        ↻ Putar Ulang Sampul Pembuka
+      </button>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       3. HERO HEADER HALAMAN SEJARAH (CORAK TAPIS LAMPUNG BERTINGKAT)
+       ===================================================================== -->
+  <!-- GANTI DENGAN FILE MOTIF ANDA: cb3ba79e-c341-4e24-a0e2-e7a64183a9f3.jpg -->
+  <section id="header-sejarah" class="relative py-16 sm:py-24 tapis-stepped-pattern text-ivory overflow-hidden">
+    <!-- Lapisan Motif Gambar File Lokal/Unggahan dengan opacity lembut agar motif tetap terlihat tanpa menabrak teks -->
+    <div
+      aria-hidden="true"
+      class="absolute inset-0 bg-cover bg-center opacity-20 mix-blend-soft-light pointer-events-none"
+      style="background-image: url('cb3ba79e-c341-4e24-a0e2-e7a64183a9f3.jpg');"
+    ></div>
+
+    <!-- Lapisan Gradasi Gelap Multi-Stop (#140A08 / #220E0C / #160B09) untuk Kejelasan Maksimal -->
+    <div
+      aria-hidden="true"
+      class="absolute inset-0 bg-gradient-to-b from-[#140A08]/90 via-[#220E0C]/82 to-[#160B09]/92 pointer-events-none"
+    ></div>
+
+    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-[#140A08]/85 border border-tapis-gold/55 text-tapis-light text-xs font-semibold tracking-wider uppercase mb-5 shadow-xs">
+        Arsip Budaya &amp; Narasi Masyarakat Adat
+      </span>
+      <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-5 hero-text-shadow">
+        Sejarah &amp; Nilai Luhur Keratuan Menangsi
+      </h2>
+      <p class="text-base sm:text-lg text-ivory/95 leading-relaxed max-w-2xl mx-auto mb-8 hero-text-shadow">
+        Mengenal lebih dekat akar tradisi, tatanan sosial, dan semangat kebersamaan Masyarakat Adat Keratuan Menangsi di Kabupaten Lampung Selatan yang terus lestari lintas generasi.
+      </p>
+
+      <!-- Navigasi Cepat Bab & Tombol Putar Ulang Sampul -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+        <a href="#asal-usul" class="px-4 py-2 rounded-full bg-tapis-gold hover:bg-tapis-light text-wood-dark text-xs sm:text-sm font-bold transition-colors">
+          Bab I: Asal-Usul
+        </a>
+        <a href="#falsafah" class="px-4 py-2 rounded-full bg-[#140A08]/80 hover:bg-[#140A08] border border-tapis-gold/50 text-ivory text-xs sm:text-sm font-semibold transition-colors">
+          Bab II: Falsafah Adat
+        </a>
+        <a href="#warisan-kriya" class="px-4 py-2 rounded-full bg-[#140A08]/80 hover:bg-[#140A08] border border-tapis-gold/50 text-ivory text-xs sm:text-sm font-semibold transition-colors">
+          Bab III: Warisan Kriya
+        </a>
+        <button onclick="reopenCover()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#140A08]/75 hover:bg-[#140A08] border border-tapis-gold/40 text-xs sm:text-sm text-tapis-light font-medium transition-colors cursor-pointer">
+          <span>✦ Sampul Pembuka</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pemisah Motif Tapis Lampung -->
+  <div class="tapis-divider" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       4. BAB I: AKAR SEJARAH & LINIMASA INTERAKTIF KERATUAN MENANGSI
+       ===================================================================== -->
+  <!-- EDIT SEJARAH DI SINI: Ubah teks narasi dan linimasa sesuai catatan resmi tetua adat Keratuan Menangsi -->
+  <section id="asal-usul" class="py-16 sm:py-24 bg-ivory subtle-weave">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Pembuka Bab I -->
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal-on-scroll">
+        <span class="text-xs uppercase tracking-[0.2em] font-bold text-tapis-maroon">Bab Pertama</span>
+        <h3 class="font-serif text-3xl sm:text-4xl font-bold text-wood-dark mt-2 mb-4">
+          Akar Sejarah &amp; Keberadaan Keratuan Menangsi
+        </h3>
+        <p class="text-sm sm:text-base text-ink/80 leading-relaxed">
+          Di tanah subur Lampung Selatan, tatanan masyarakat adat tumbuh berlandaskan musyawarah, penghormatan kepada leluhur, serta harmoni dengan alam sekitar.
+        </p>
+      </div>
+
+      <!-- Kartu Narasi Utama Bab I -->
+      <div class="bg-white/90 backdrop-blur-xs rounded-3xl p-6 sm:p-10 border border-wood/15 shadow-sm mb-14 reveal-on-scroll">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4 text-sm sm:text-base text-ink/85 leading-relaxed">
+            <h4 class="font-serif text-2xl font-bold text-wood-dark">
+              Jejak Peradaban Adat di Pesisir &amp; Daratan Lampung Selatan
+            </h4>
+            <!-- EDIT SEJARAH DI SINI: Ganti paragraf sejarah di bawah ini -->
+            <p>
+              <strong>Keratuan Menangsi</strong> merupakan bagian penting dari mozaik masyarakat adat di Kabupaten Lampung Selatan, Provinsi Lampung. Sejak masa lampau, sistem persekutuan adat ini menjadi pusat pengayoman sosial, penyelesaian musyawarah mufakat, serta penjaga tata krama kehidupan bermasyarakat.
+            </p>
+            <p>
+              Dalam perjalanan sejarahnya, masyarakat adat Keratuan Menangsi dikenal menjunjung tinggi keterbukaan terhadap pendatang (<em>Nengah Nyappur</em>) sembari tetap teguh memegang marwah dan jati diri adat istiadat. Setiap upacara adat, pernikahan, hingga penyambutan tamu agung selalu diiringi simbol-simbol budaya yang sarat makna filosofis.
+            </p>
+            <p class="text-xs sm:text-sm text-wood-light italic pt-2 border-t border-wood/10">
+              *Catatan: Narasi sejarah pada bagian ini dapat diperkaya secara berkala berdasarkan tuturan para Penyimbang Adat dan arsip keluarga besar Keratuan Menangsi.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5">
+            <!-- GANTI FOTO DOKUMENTASI SEJARAH DI SINI -->
+            <div class="relative rounded-2xl overflow-hidden shadow-lg border-2 border-tapis-gold/40">
+              <img
+                src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=80"
+                alt="Wastra dan Simbol Adat Keratuan Menangsi"
+                onerror="this.src='https://placehold.co/700x800/3E2417/E7C15A?text=Keratuan+Menangsi'"
+                class="w-full h-72 sm:h-80 object-cover"
+              />
+              <div class="bg-wood-dark text-ivory px-4 py-3 text-xs">
+                <span class="font-semibold text-tapis-light">Simbol Kehormatan Adat:</span> Wastra tapis dan ornamen tradisional yang diwariskan lintas generasi.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Linimasa Interaktif (Timeline Era ke Era) -->
+      <!-- EDIT SEJARAH DI SINI: Sesuaikan fase linimasa bila diperlukan -->
+      <div class="relative max-w-3xl mx-auto">
+        <div class="absolute left-5 sm:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-tapis-gold via-tapis-maroon to-tapis-gold sm:-translate-x-1/2"></div>
+
+        <!-- Titik Linimasa 1 -->
+        <div class="relative pl-14 sm:pl-0 mb-10 sm:flex sm:justify-between sm:items-center reveal-on-scroll">
+          <div class="sm:w-[45%] sm:text-right sm:pr-8">
+            <span class="inline-block px-3 py-1 rounded-full bg-tapis-maroon text-white text-xs font-bold mb-2">Fase I • Pembentukan Tatanan Adat</span>
+            <h5 class="font-serif text-xl font-bold text-wood-dark mb-1.5">Lahirnya Persekutuan &amp; Kepemimpinan Adat</h5>
+            <p class="text-xs sm:text-sm text-ink/80 leading-relaxed">
+              Para leluhur membentuk struktur kepenyimbangan dan tatanan sosial Keratuan Menangsi sebagai pedoman hidup rukun, adil, dan saling menghormati di wilayah Lampung Selatan.
+            </p>
+          </div>
+          <div class="absolute left-2.5 sm:left-1/2 top-1 w-5 h-5 rounded-full bg-tapis-gold border-4 border-ivory shadow-md sm:-translate-x-1/2"></div>
+          <div class="hidden sm:block sm:w-[45%]"></div>
+        </div>
+
+        <!-- Titik Linimasa 2 -->
+        <div class="relative pl-14 sm:pl-0 mb-10 sm:flex sm:justify-between sm:items-center reveal-on-scroll">
+          <div class="hidden sm:block sm:w-[45%]"></div>
+          <div class="absolute left-2.5 sm:left-1/2 top-1 w-5 h-5 rounded-full bg-tapis-maroon border-4 border-ivory shadow-md sm:-translate-x-1/2"></div>
+          <div class="sm:w-[45%] sm:pl-8">
+            <span class="inline-block px-3 py-1 rounded-full bg-wood text-tapis-light text-xs font-bold mb-2">Fase II • Tradisi &amp; Seni Kriya Rumah Tangga</span>
+            <h5 class="font-serif text-xl font-bold text-wood-dark mb-1.5">Sulam Tapis &amp; Anyaman sebagai Bagian Hidup</h5>
+            <p class="text-xs sm:text-sm text-ink/80 leading-relaxed">
+              Keterampilan menyulam benang emas tapis, menganyam bambu/rotan, dan mengukir kayu diwariskan dari ibu ke anak serta antargenerasi sebagai kelengkapan upacara adat maupun kebutuhan harian.
+            </p>
+          </div>
+        </div>
+
+        <!-- Titik Linimasa 3 -->
+        <div class="relative pl-14 sm:pl-0 sm:flex sm:justify-between sm:items-center reveal-on-scroll">
+          <div class="sm:w-[45%] sm:text-right sm:pr-8">
+            <span class="inline-block px-3 py-1 rounded-full bg-tapis-gold text-wood-dark text-xs font-bold mb-2">Fase III • Era Kebangkitan Ekonomi Kreatif</span>
+            <h5 class="font-serif text-xl font-bold text-wood-dark mb-1.5">Berdirinya Menangsi Heritage Craft</h5>
+            <p class="text-xs sm:text-sm text-ink/80 leading-relaxed">
+              Generasi penerus bersama para pengrajin warga adat menghimpun karya-karya terbaik ke dalam wadah <strong>Menangsi Heritage Craft</strong> agar warisan leluhur dikenal luas dan memberi manfaat ekonomi langsung bagi warga.
+            </p>
+          </div>
+          <div class="absolute left-2.5 sm:left-1/2 top-1 w-5 h-5 rounded-full bg-tapis-gold border-4 border-ivory shadow-md sm:-translate-x-1/2"></div>
+          <div class="hidden sm:block sm:w-[45%]"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. BAB II: FALSAFAH HIDUP & NILAI ADAT (INTERAKTIF KLIK/PILIH)
+       ===================================================================== -->
+  <section id="falsafah" class="py-16 sm:py-24 bg-sand/75 border-y border-wood/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal-on-scroll">
+        <span class="text-xs uppercase tracking-[0.2em] font-bold text-tapis-maroon">Bab Kedua</span>
+        <h3 class="font-serif text-3xl sm:text-4xl font-bold text-wood-dark mt-2 mb-3">
+          Falsafah Hidup Masyarakat Adat
+        </h3>
+        <p class="text-sm sm:text-base text-ink/80">
+          Klik salah satu pilar nilai adat di bawah ini untuk membaca maknanya dalam kehidupan warga Keratuan Menangsi dan proses berkarya kami.
+        </p>
+      </div>
+
+      <!-- Tab Tombol 5 Pilar Falsafah Lampung (Interaktif) -->
+      <div id="philosophy-tabs" class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-8 reveal-on-scroll">
+        <!-- Dirender otomatis oleh JavaScript -->
+      </div>
+
+      <!-- Panel Penjelasan Falsafah Terpilih -->
+      <div id="philosophy-display" class="max-w-3xl mx-auto bg-ivory rounded-3xl p-6 sm:p-10 border-2 border-tapis-gold/40 shadow-md transition-all duration-300 reveal-on-scroll">
+        <!-- Konten diisi oleh JavaScript -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. BAB III: DARI TRADISI MENJADI KARYA KRIYA
+       ===================================================================== -->
+  <section id="warisan-kriya" class="py-16 sm:py-24 bg-ivory">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal-on-scroll">
+        <span class="text-xs uppercase tracking-[0.2em] font-bold text-tapis-maroon">Bab Ketiga</span>
+        <h3 class="font-serif text-3xl sm:text-4xl font-bold text-wood-dark mt-2 mb-3">
+          Bagaimana Sejarah Hidup dalam Setiap Karya Kriya
+        </h3>
+        <p class="text-sm sm:text-base text-ink/80">
+          Setiap motif yang disulam dan setiap bilah bambu yang dianyam menyimpan doa, kesabaran, dan identitas kebudayaan Lampung Selatan.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        <!-- Kartu Motif 1 -->
+        <div class="bg-sand/65 rounded-2xl p-6 sm:p-7 border border-wood/15 hover:border-tapis-gold transition-all reveal-on-scroll reveal-delay-1">
+          <div class="w-12 h-12 rounded-xl bg-tapis-maroon text-tapis-light flex items-center justify-center font-serif text-xl font-bold mb-5">
+            I
+          </div>
+          <h4 class="font-serif text-xl font-bold text-wood-dark mb-2.5">Motif Pucuk Rebung</h4>
+          <p class="text-sm text-ink/80 leading-relaxed">
+            Bentuk segitiga menjulang yang kerap menghiasi kain tapis dan ukiran kayu kami melambangkan pertumbuhan, harapan baik, serta semangat pantang menyerah yang terus mengarah ke atas.
+          </p>
+        </div>
+
+        <!-- Kartu Motif 2 -->
+        <div class="bg-sand/65 rounded-2xl p-6 sm:p-7 border border-wood/15 hover:border-tapis-gold transition-all reveal-on-scroll reveal-delay-2">
+          <div class="w-12 h-12 rounded-xl bg-wood text-tapis-light flex items-center justify-center font-serif text-xl font-bold mb-5">
+            II
+          </div>
+          <h4 class="font-serif text-xl font-bold text-wood-dark mb-2.5">Simbol Mahkota Siger</h4>
+          <p class="text-sm text-ink/80 leading-relaxed">
+            Lekuk mahkota Siger mencerminkan keagungan budi pekerti, kehormatan keluarga, serta tanggung jawab menjaga nama baik masyarakat adat Keratuan Menangsi di mana pun berada.
+          </p>
+        </div>
+
+        <!-- Kartu Motif 3 -->
+        <div class="bg-sand/65 rounded-2xl p-6 sm:p-7 border border-wood/15 hover:border-tapis-gold transition-all reveal-on-scroll reveal-delay-3">
+          <div class="w-12 h-12 rounded-xl bg-tapis-gold text-wood-dark flex items-center justify-center font-serif text-xl font-bold mb-5">
+            III
+          </div>
+          <h4 class="font-serif text-xl font-bold text-wood-dark mb-2.5">Anyaman Alam Pedesaan</h4>
+          <p class="text-sm text-ink/80 leading-relaxed">
+            Bilah bambu dan rotan yang saling mengikat kuat mengajarkan bahwa kekuatan masyarakat adat lahir dari kebersamaan—satu bilah mudah patah, namun teranyam rapi menjadi kokoh.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       7. BAB IV: PETUAH LUHUR & GALERI JEJAK BUDAYA
+       ===================================================================== -->
+  <section id="petuah" class="py-16 sm:py-24 bg-wood-dark text-ivory relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <!-- Bingkai Kutipan / Petuah Budaya Ala Undangan Digital -->
+      <div class="max-w-3xl mx-auto text-center p-8 sm:p-12 rounded-3xl bg-wood-medium/70 border border-tapis-gold/45 shadow-2xl mb-16 reveal-on-scroll">
+        <span class="text-tapis-bright text-2xl block mb-4">❖</span>
+        <!-- EDIT SEJARAH DI SINI: Ganti petuah / kutipan adat di bawah ini -->
+        <blockquote class="font-serif italic text-xl sm:text-3xl text-white leading-relaxed mb-5">
+          “Adat bukan sekadar kenangan masa silam, melainkan pelita yang menuntun tangan dan hati kita berkarya hari ini demi kemuliaan generasi esok.”
+        </blockquote>
+        <p class="text-xs sm:text-sm uppercase tracking-widest text-tapis-light font-semibold">
+          — Petuah Masyarakat Adat Keratuan Menangsi, Lampung Selatan
+        </p>
+      </div>
+
+      <!-- Galeri Dokumentasi Budaya (3 Foto) -->
+      <div class="mb-14 reveal-on-scroll">
+        <h4 class="font-serif text-2xl font-bold text-center text-tapis-light mb-8">
+          Potret Tradisi &amp; Ketekunan Pengrajin
+        </h4>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+          <!-- GANTI FOTO DOKUMENTASI 1 DI SINI -->
+          <div class="rounded-2xl overflow-hidden border border-tapis-gold/30 h-64 group">
+            <img
+              src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=80"
+              alt="Dokumentasi Kriya Kayu & Ornamen"
+              onerror="this.src='https://placehold.co/600x500/3E2417/E7C15A?text=Dokumentasi+Budaya+1'"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <!-- GANTI FOTO DOKUMENTASI 2 DI SINI -->
+          <div class="rounded-2xl overflow-hidden border border-tapis-gold/30 h-64 group">
+            <img
+              src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&w=700&q=80"
+              alt="Dokumentasi Proses Tenun & Sulam"
+              onerror="this.src='https://placehold.co/600x500/7C221E/FAF6F0?text=Dokumentasi+Budaya+2'"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <!-- GANTI FOTO DOKUMENTASI 3 DI SINI -->
+          <div class="rounded-2xl overflow-hidden border border-tapis-gold/30 h-64 group">
+            <img
+              src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=80"
+              alt="Dokumentasi Karya Kerajinan Tangan"
+              onerror="this.src='https://placehold.co/600x500/2B1610/C9971E?text=Dokumentasi+Budaya+3'"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Ajakan Kembali ke Katalog Produk -->
+      <div class="text-center pt-8 border-t border-ivory/15 reveal-on-scroll">
+        <h4 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-3">
+          Miliki Bagian dari Warisan Budaya Ini
+        </h4>
+        <p class="text-sm sm:text-base text-ivory/80 max-w-xl mx-auto mb-7">
+          Setiap karya kriya yang Anda pilih turut menjaga keberlanjutan tradisi dan memberdayakan keluarga pengrajin adat Keratuan Menangsi di Lampung Selatan.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="index.html#katalog" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-tapis-gold hover:bg-tapis-light text-wood-dark font-bold text-sm sm:text-base shadow-lg transition-all">
+            Jelajahi Katalog Produk
+          </a>
+          <button onclick="openDirectWhatsApp()" class="w-full sm:w-auto px-7 py-4 rounded-xl bg-white/10 hover:bg-white/20 border border-ivory/30 text-white font-semibold text-sm sm:text-base transition-all cursor-pointer">
+            Hubungi Pengrajin via WhatsApp
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       8. FOOTER RINGKAS
+       ===================================================================== -->
+  <footer class="bg-[#140A08] text-ivory/75 py-8 border-t border-ivory/10 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>&copy; <span id="current-year">2026</span> <span id="footer-store-name" class="text-ivory font-semibold">Menangsi Heritage Craft</span> — Keratuan Menangsi, Lampung Selatan.</p>
+      <div class="flex items-center gap-5">
+        <a id="footer-ig-link" href="https://instagram.com/menangsiheritagecraft" target="_blank" rel="noopener" class="hover:text-tapis-light transition-colors">Instagram</a>
+        <a id="footer-tiktok-link" href="https://tiktok.com/@menangsiheritagecraft" target="_blank" rel="noopener" class="hover:text-tapis-light transition-colors">TikTok</a>
+        <a href="index.html" class="hover:text-tapis-light transition-colors">Beranda &amp; Katalog</a>
+        <a href="#header-sejarah" class="hover:text-tapis-light transition-colors">Kembali ke Atas ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       PENGATURAN KONFIGURASI & INTERAKSI HALAMAN SEJARAH
+       ===================================================================== -->
+  <script>
+    /**
+     * PENGATURAN KONTAK, MEDIA SOSIAL & NAMA BRAND (Samakan dengan index.html)
+     */
+    const PAGE_CONFIG = {
+      whatsappNumber: "6281234567890", // Ganti dengan nomor WhatsApp Anda (format 628...)
+      storeName: "Menangsi Heritage Craft",
+      instagram: "https://instagram.com/menangsiheritagecraft",
+      tiktok: "https://tiktok.com/@menangsiheritagecraft"
+    };
+
+    /**
+     * EDIT SEJARAH DI SINI: Data interaktif 5 pilar falsafah adat Keratuan Menangsi
+     */
+    const PHILOSOPHY_ITEMS = [
+      {
+        id: "piil",
+        title: "Piil Pesenggiri",
+        subtitle: "Harga Diri & Kehormatan Luhur",
+        description:
+          "Prinsip utama masyarakat adat Lampung dalam menjaga martabat, nama baik, dan kualitas perilaku. Dalam berkarya kriya, Piil Pesenggiri diwujudkan dengan menjaga mutu setiap jahitan tapis dan anyaman agar tidak mengecewakan siapa pun yang memilikinya."
+      },
+      {
+        id: "juluk",
+        title: "Juluk Adok",
+        subtitle: "Gelar Adat & Tanggung Jawab Moral",
+        description:
+          "Pemberian gelar adat yang menyertai kedewasaan dan peran seseorang dalam masyarakat Keratuan Menangsi. Setiap gelar membawa amanah untuk memberi teladan kebaikan serta menjaga kelestarian adat."
+      },
+      {
+        id: "nemui",
+        title: "Nemui Nyimah",
+        subtitle: "Memuliakan Tamu dengan Ketulusan",
+        description:
+          "Sikap ramah, terbuka, dan bermurah hati dalam menyambut setiap tamu yang berkunjung ke tanah Lampung Selatan. Tradisi ini menginspirasi berbagai kriya perangkat jamuan seperti nampan ukir dan bakul saji rotan."
+      },
+      {
+        id: "nengah",
+        title: "Nengah Nyappur",
+        subtitle: "Berbaur & Membangun Persaudaraan",
+        description:
+          "Kesediaan untuk bergaul secara luas, terbuka terhadap kemajuan zaman, serta menjalin silaturahmi lintas daerah tanpa kehilangan jati diri sebagai warga adat Keratuan Menangsi."
+      },
+      {
+        id: "sakai",
+        title: "Sakai Sambayan",
+        subtitle: "Gotong Royong & Saling Menopang",
+        description:
+          "Semangat tolong-menolong dalam suka maupun duka. Nilai inilah yang menjadi roh berdirinya Menangsi Heritage Craft—tempat para pengrajin saling berbagi ilmu, bahan, dan peluang pasar bersama."
+      }
+    ];
+
+    let activePhilosophyId = PHILOSOPHY_ITEMS[0].id;
+
+    // Fungsi Membuka Tirai Sampul Undangan Sejarah
+    function openHistoryCover() {
+      const cover = document.getElementById("opening-cover");
+      cover.classList.add("cover-opened");
+      document.body.classList.remove("overflow-hidden");
+    }
+
+    // Fungsi Memutar Ulang Sampul Pembuka
+    function reopenCover() {
+      const cover = document.getElementById("opening-cover");
+      cover.classList.remove("cover-opened");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // Render Tab & Kartu Falsafah Hidup Interaktif
+    function renderPhilosophySection() {
+      const tabsContainer = document.getElementById("philosophy-tabs");
+      const displayContainer = document.getElementById("philosophy-display");
+
+      tabsContainer.innerHTML = PHILOSOPHY_ITEMS.map((item) => {
+        const isActive = item.id === activePhilosophyId;
+        return `
+          <button
+            onclick="selectPhilosophy('${item.id}')"
+            class="px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+              isActive
+                ? "bg-tapis-maroon text-white shadow-md scale-105"
+                : "bg-ivory text-wood-dark border border-wood/20 hover:bg-wood hover:text-white"
+            }"
+          >
+            ${item.title}
+          </button>
+        `;
+      }).join("");
+
+      const selected = PHILOSOPHY_ITEMS.find((i) => i.id === activePhilosophyId) || PHILOSOPHY_ITEMS[0];
+      displayContainer.innerHTML = `
+        <div class="text-center">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-tapis-gold/20 text-wood-dark text-xs font-bold mb-3">
+            Pilar Falsafah Adat
+          </span>
+          <h4 class="font-serif text-2xl sm:text-3xl font-bold text-wood-dark mb-1.5">
+            ${selected.title}
+          </h4>
+          <p class="text-xs sm:text-sm font-semibold text-tapis-maroon mb-5">
+            “${selected.subtitle}”
+          </p>
+          <p class="text-sm sm:text-base text-ink/85 leading-relaxed max-w-2xl mx-auto">
+            ${selected.description}
+          </p>
+        </div>
+      `;
+    }
+
+    function selectPhilosophy(id) {
+      activePhilosophyId = id;
+      renderPhilosophySection();
+    }
+
+    // Indikator Progres Baca di Bagian Atas Layar
+    function updateReadingProgress() {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById("reading-progress").style.width = `${Math.min(100, Math.max(0, progress))}%`;
+    }
+
+    // Animasi Muncul Bertahap Saat Digulir (Scroll Reveal)
+    function initScrollReveal() {
+      const elements = document.querySelectorAll(".reveal-on-scroll");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      elements.forEach((el) => observer.observe(el));
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById("mobile-menu");
+      const openIcon = document.getElementById("menu-icon-open");
+      const closeIcon = document.getElementById("menu-icon-close");
+
+      menu.classList.toggle("hidden");
+      openIcon.classList.toggle("hidden");
+      closeIcon.classList.toggle("hidden");
+    }
+
+    function openDirectWhatsApp() {
+      const text = `Tabik Pun! Halo Admin *${PAGE_CONFIG.storeName}*, saya baru saja membaca halaman sejarah Keratuan Menangsi dan ingin bertanya mengenai produk kerajinan tangan.`;
+      const waUrl = `https://wa.me/${PAGE_CONFIG.whatsappNumber}?text=${encodeURIComponent(text)}`;
+      window.open(waUrl, "_blank", "noopener,noreferrer");
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("nav-store-name").textContent = PAGE_CONFIG.storeName;
+      document.getElementById("footer-store-name").textContent = PAGE_CONFIG.storeName;
+      document.getElementById("footer-ig-link").href = PAGE_CONFIG.instagram;
+      document.getElementById("footer-tiktok-link").href = PAGE_CONFIG.tiktok;
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+
+      renderPhilosophySection();
+      initScrollReveal();
+      window.addEventListener("scroll", updateReadingProgress, { passive: true });
+    });
+  </script>
+</body>
+</html>

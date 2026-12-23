@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baca Berita — Menangsi Heritage Craft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF6F0',
+            sand: '#F2EAE0',
+            wood: { DEFAULT: '#5C3A21', dark: '#2B1610', light: '#8A5A36' },
+            tapis: { gold: '#C9971E', light: '#E7C15A', maroon: '#7C221E', maroonDark: '#4D1210' },
+            ink: '#2C1E16'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-ivory text-ink font-sans antialiased">
+
+  <div class="fixed top-0 left-0 right-0 h-1 z-50 bg-wood-dark/10 pointer-events-none">
+    <div id="reading-progress" class="h-full bg-gradient-to-r from-tapis-maroon via-tapis-gold to-tapis-light w-0 transition-all duration-150"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-wood/15 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between gap-4 h-20">
+        <a href="index.html" class="flex items-center gap-3 shrink-0 group">
+          <img
+            src="https://res.cloudinary.com/v7pmhpn0/image/upload/v1797797126/Gemini_Generated_Image_debd4c8787afa133.jpg"
+            alt="Logo Menangsi Heritage Craft"
+            onerror="this.style.display='none'"
+            class="w-10 h-10 rounded-xl object-contain shrink-0 bg-ivory/90 p-0.5 border border-tapis-gold/60 group-hover:scale-105 transition-transform"
+          />
+          <div class="whitespace-nowrap">
+            <span class="block font-serif font-bold text-base sm:text-lg text-wood-dark leading-tight tracking-tight whitespace-nowrap" id="nav-store-name">
+              Menangsi Heritage Craft
+            </span>
+            <span class="block text-[10px] uppercase tracking-wider text-tapis-maroon font-semibold whitespace-nowrap">
+              Keratuan Menangsi • Lampung
+            </span>
+          </div>
+        </a>
+
+        <nav class="hidden xl:flex items-center gap-5 text-sm font-medium text-wood-dark whitespace-nowrap">
+          <a href="index.html" class="whitespace-nowrap hover:text-tapis-maroon transition-colors">Beranda</a>
+          <a href="sejarah.html" class="whitespace-nowrap hover:text-tapis-maroon transition-colors">Sejarah Keratuan</a>
+          <a href="berita.html" class="whitespace-nowrap text-tapis-maroon font-semibold hover:text-wood transition-colors">Berita</a>
+
+          <a href="index.html#katalog" class="whitespace-nowrap hover:text-tapis-maroon transition-colors">Katalog Produk</a>
+          <a href="index.html#kontak" class="whitespace-nowrap hover:text-tapis-maroon transition-colors">Kontak</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 shrink-0">
+          <button onclick="openDirectWhatsApp()" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-wood/25 bg-sand/70 hover:bg-wood hover:text-white text-wood-dark text-xs font-semibold transition-all whitespace-nowrap cursor-pointer">
+            <svg class="w-4 h-4 text-emerald-700 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            <span class="whitespace-nowrap">Tanya Pengrajin</span>
+          </button>
+          <a href="berita.html" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-tapis-maroon hover:bg-tapis-maroonDark text-white text-xs sm:text-sm font-semibold shadow-md transition-all whitespace-nowrap">
+            <span>← Berita</span>
+          </a>
+          <button onclick="toggleMobileMenu()" aria-label="Buka Menu Navigasi" class="xl:hidden p-2.5 rounded-xl border border-wood/20 text-wood-dark hover:bg-sand shrink-0 cursor-pointer">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden xl:hidden bg-ivory border-t border-wood/15 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+      <a href="index.html" class="block py-2.5 px-3 rounded-lg hover:bg-sand font-medium text-wood-dark">Beranda</a>
+      <a href="sejarah.html" class="block py-2.5 px-3 rounded-lg hover:bg-sand font-medium text-wood-dark">Sejarah Keratuan</a>
+      <a href="berita.html" class="block py-2.5 px-3 rounded-lg bg-tapis-gold/15 font-semibold text-tapis-maroon">Berita &amp; Warta</a>
+
+      <a href="index.html#katalog" class="block py-2.5 px-3 rounded-lg hover:bg-sand font-medium text-wood-dark">Katalog Produk</a>
+      <a href="index.html#kontak" class="block py-2.5 px-3 rounded-lg hover:bg-sand font-medium text-wood-dark">Kontak</a>
+
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <article id="article-container" class="reveal-on-scroll is-visible"></article>
+    <section id="related-news" class="mt-16 pt-10 border-t border-wood/15 reveal-on-scroll"></section>
+  </main>
+
+  <footer class="bg-[#140A08] text-ivory/75 py-8 border-t border-ivory/10 text-xs mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>&copy; <span id="current-year">2026</span> Menangsi Heritage Craft — Keratuan Menangsi, Lampung Selatan.</p>
+      <div class="flex items-center gap-5">
+        <a href="index.html" class="hover:text-tapis-light">Beranda</a>
+        <a href="sejarah.html" class="hover:text-tapis-light">Sejarah</a>
+        <a href="berita.html" class="hover:text-tapis-light">Berita</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+        const NEWS_CONFIG = {
+      // TEMPEL LINK CSV GOOGLE SHEETS BERITA YANG SAMA SEPERTI DI berita.html
+      googleSheetsCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTOci3czXxtMv3-ioUhAyZ13oLiUvkM1VOAZfs3O3Cdb9e8RiVtjqu0mqEsnhSr0Un-5y7zKuZ9I6At/pub?gid=0&single=true&output=csv",
+      // GANTI DENGAN URL CLOUDFLARE WORKER ANDA (tanpa garis miring di akhir)
+      // Kosongkan ("") jika ingin fallback ke window.location.href
+      shareBaseUrl: "https://menangsih-share.menangsih-heritage-craft.workers.dev"
+    };
+
+    const NEWS_ITEMS = [
+      {
+        id: 1,
+        slug: "peluncuran-katalog-tapis-menangsi",
+        title: "Menangsi Heritage Craft Resmi Meluncurkan Katalog Digital Wastra & Kriya Adat",
+        category: "Budaya",
+        date: "2026-12-18",
+        author: "Tim Redaksi Menangsi",
+        image: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1000&q=80",
+        summary: "Wadah ekonomi kreatif masyarakat adat Keratuan Menangsi kini hadir secara daring untuk memperkenalkan kain tapis dan kriya lokal ke pasar nasional.",
+        content: "Masyarakat Adat Keratuan Menangsi di Kabupaten Lampung Selatan resmi meluncurkan katalog digital Menangsi Heritage Craft. Langkah ini bertujuan memperluas jangkauan pemasaran karya pengrajin lokal tanpa menghilangkan nilai filosofis yang melekat pada setiap produk.||Melalui platform ini, pembeli dari seluruh Indonesia dapat melihat detail ukuran, bahan baku alami, serta filosofi di balik motif tapis, anyaman bambu, dan ukiran kayu. Pemesanan terhubung langsung ke pengrajin melalui WhatsApp.||Diharapkan kehadiran katalog digital ini mampu mendorong regenerasi pengrajin muda di lingkungan adat sekaligus meningkatkan kesejahteraan keluarga perajin.",
+        status: "publish"
+      },
+      {
+        id: 2,
+        slug: "pelatihan-anyaman-bambu-pemuda-adat",
+        title: "Pelatihan Anyaman Bambu & Rotan untuk Generasi Muda Keratuan Menangsi",
+        category: "Pemberdayaan",
+        date: "2026-12-10",
+        author: "Pengurus Adat",
+        image: "https://images.unsplash.com/photo-1595408076683-5d1169171369?auto=format&fit=crop&w=1000&q=80",
+        summary: "Puluhan pemuda adat mengikuti lokakarya menganyam bambu tali dan rotan pilihan bersama para sesepuh perajin desa.",
+        content: "Untuk menjaga kelestarian keterampilan tradisional, pengurus adat Keratuan Menangsi menyelenggarakan pelatihan anyaman bambu dan rotan selama tiga hari di balai musyawarah setempat.||Peserta diajarkan mulai dari teknik memilih bambu tua yang tahan lama, proses pengeringan alami, hingga pola anyaman geometris khas Lampung Selatan. Hasil karya peserta nantinya akan dikurasi untuk masuk ke katalog Menangsi Heritage Craft.",
+        status: "publish"
+      },
+      {
+        id: 3,
+        slug: "filosofi-motif-pucuk-rebung-tapis",
+        title: "Mengenal Makna Filosofis Motif Pucuk Rebung pada Sulam Tapis Lampung",
+        category: "Edukasi",
+        date: "2026-12-02",
+        author: "Bidang Budaya & Arsip",
+        image: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80",
+        summary: "Bentuk segitiga menjulang pada motif pucuk rebung menyimpan pesan harapan, ketekunan, dan pertumbuhan yang terus mengarah ke atas.",
+        content: "Salah satu motif yang paling mudah dikenali dalam kain tapis dan ukiran kayu Keratuan Menangsi adalah Pucuk Rebung. Motif berbentuk segitiga berjajar ini terinspirasi dari tunas bambu muda yang terus tumbuh lurus ke atas.||Bagi masyarakat adat Lampung, motif ini melambangkan harapan agar setiap individu dan keluarga senantiasa berkembang menuju kebaikan serta memiliki ketahanan dalam menghadapi tantangan hidup.",
+        status: "publish"
+      },
+      {
+        id: 4,
+        slug: "persiapan-pameran-kriya-lampung-selatan",
+        title: "Menangsi Heritage Craft Bersiap Mengikuti Pameran Kriya Lampung Selatan",
+        category: "Kegiatan",
+        date: "2026-11-24",
+        author: "Tim Redaksi Menangsi",
+        image: "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1000&q=80",
+        summary: "Sejumlah koleksi unggulan mulai dari tapis Jung Sarat hingga miniatur Siger kayu jati sedang melalui tahap kurasi akhir.",
+        content: "Menjelang agenda pameran ekonomi kreatif tingkat kabupaten di Lampung Selatan, para pengrajin Menangsi Heritage Craft melakukan kurasi akhir terhadap belasan koleksi unggulan.||Koleksi yang akan ditampilkan meliputi Kain Tapis Jung Sarat Klasik, tas selempang anyaman bambu berlapis tapis, serta nampan ukir motif Siger. Pengunjung pameran juga dapat menyaksikan langsung demonstrasi penyulaman benang emas oleh ibu-ibu pengrajin.",
+        status: "publish"
+      }
+    ];
+
+    function formatDateIndo(dateStr) {
+      if (!dateStr) return "-";
+      const d = new Date(dateStr + "T00:00:00");
+      return isNaN(d.getTime()) ? dateStr : d.toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+    }
+
+    function parseCsvRows(csvText) {
+      const rows = [];
+      let row = [], current = "", inQuotes = false;
+      const text = csvText.replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        if (ch === '"') {
+          if (inQuotes && text[i + 1] === '"') { current += '"'; i++; }
+          else inQuotes = !inQuotes;
+        } else if (ch === "," && !inQuotes) {
+          row.push(current.trim()); current = "";
+        } else if (ch === "\n" && !inQuotes) {
+          row.push(current.trim());
+          if (row.some(cell => cell.length > 0)) rows.push(row);
+          row = []; current = "";
+        } else {
+          current += ch;
+        }
+      }
+      row.push(current.trim());
+      if (row.some(cell => cell.length > 0)) rows.push(row);
+      return rows;
+    }
+
+    function parseCsvLine(line) {
+      const result = [];
+      let current = "", inQuotes = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"') {
+          if (inQuotes && line[i + 1] === '"') { current += '"'; i++; }
+          else inQuotes = !inQuotes;
+        } else if (ch === "," && !inQuotes) {
+          result.push(current.trim()); current = "";
+        } else current += ch;
+      }
+      result.push(current.trim());
+      return result;
+    }
+
+    function parseNewsCsv(csvText) {
+      const matrix = parseCsvRows(csvText);
+      if (matrix.length < 2) return [];
+      const headers = matrix[0].map(h => h.toLowerCase());
+      const rows = [];
+      for (let i = 1; i < matrix.length; i++) {
+        const cols = matrix[i];
+        const item = {};
+        headers.forEach((key, idx) => { item[key] = cols[idx] ?? ""; });
+        if (!item.title || (item.status || "publish").toLowerCase() === "draft") continue;
+        rows.push({
+          id: Number(item.id) || i,
+          slug: item.slug || String(i),
+          title: item.title,
+          category: item.category || "Budaya",
+          date: item.date || "",
+          author: item.author || "Tim Redaksi Menangsi",
+          image: item.image || "https://placehold.co/1000x600/5C3A21/FAF6F0?text=Warta+Menangsi",
+          summary: item.summary || "",
+          content: item.content || "",
+          status: item.status || "publish"
+        });
+      }
+      return rows;
+    }
+
+    async function loadAndRender() {
+      const url = NEWS_CONFIG.googleSheetsCsvUrl;
+      if (url && url.startsWith("http")) {
+        try {
+          const sep = url.includes("?") ? "&" : "?";
+          const res = await fetch(`${url}${sep}_t=${Date.now()}`);
+          if (res.ok) {
+            const loaded = parseNewsCsv(await res.text());
+            if (loaded.length > 0) {
+              NEWS_ITEMS.length = 0;
+              NEWS_ITEMS.push(...loaded);
+            }
+          }
+        } catch (e) { console.warn("Memakai data cadangan berita:", e); }
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const targetSlug = params.get("slug");
+      const targetId = params.get("id");
+      const article =
+        (targetSlug && NEWS_ITEMS.find(n => n.slug === targetSlug || String(n.id) === String(targetSlug))) ||
+        (targetId && NEWS_ITEMS.find(n => String(n.id) === String(targetId) || n.slug === targetId)) ||
+        NEWS_ITEMS[0];
+
+      if (!article) return;
+
+      document.title = `${article.title} — Menangsi Heritage Craft`;
+      const rawContent = (article.content || article.summary || "").replace(/\r\n/g, "\n");
+      const paragraphs = rawContent.includes("||")
+        ? rawContent.split("||").map(p => p.trim()).filter(Boolean)
+        : rawContent.split(/\n\s*\n|\n/).map(p => p.trim()).filter(Boolean);
+
+      const shareBase = (NEWS_CONFIG.shareBaseUrl || "").replace(/\/+$/, "");
+      let shareUrl = window.location.href;
+      if (shareBase) {
+        const shareParams = new URLSearchParams();
+        if (article.slug) shareParams.set("slug", article.slug);
+        if (article.id) shareParams.set("id", String(article.id));
+        shareUrl = `${shareBase}/?${shareParams.toString()}`;
+      }
+      const waText = `${article.title}${article.summary ? "\n\n" + article.summary : ""}\n\nBaca selengkapnya: ${shareUrl}`;
+      const waShareHref = `https://wa.me/?text=${encodeURIComponent(waText)}`;
+
+      document.getElementById("article-container").innerHTML = `
+        <span class="inline-block px-3.5 py-1 rounded-full bg-tapis-maroon text-white text-xs font-bold mb-4">${article.category}</span>
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-wood-dark leading-tight mb-4">${article.title}</h1>
+        <p class="text-xs sm:text-sm text-wood-light font-medium mb-8">${formatDateIndo(article.date)} • Ditulis oleh <strong class="text-wood-dark">${article.author}</strong></p>
+
+        <div class="rounded-3xl overflow-hidden shadow-lg border border-wood/15 mb-9 bg-sand">
+          <img src="${article.image}" alt="${article.title}" onerror="this.src='https://placehold.co/1200x700/5C3A21/FAF6F0?text=Warta+Menangsi'" class="w-full max-h-[500px] object-cover" />
+        </div>
+
+        <div class="space-y-5 text-base sm:text-lg text-ink/90 leading-relaxed">
+          ${paragraphs.map(p => `<p>${p}</p>`).join("")}
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-wood/15 flex flex-wrap items-center justify-between gap-4">
+          <a href="berita.html" class="px-5 py-2.5 rounded-xl bg-wood hover:bg-wood-dark text-white text-sm font-semibold transition-colors">← Lihat Berita Lainnya</a>
+          <a href="${waShareHref}" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold transition-colors">Bagikan ke WhatsApp</a>
+        </div>
+      `;
+
+      const others = NEWS_ITEMS.filter(n => n.id !== article.id).slice(0, 3);
+      if (others.length > 0) {
+        document.getElementById("related-news").innerHTML = `
+          <h2 class="font-serif text-2xl font-bold text-wood-dark mb-6">Berita Lainnya</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+            ${others.map(item => `
+              <a href="berita-detail.html?id=${encodeURIComponent(item.id)}" class="bg-white rounded-2xl overflow-hidden border border-wood/15 hover:shadow-lg transition-all group block">
+                <div class="h-40 overflow-hidden bg-sand">
+                  <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div class="p-4">
+                  <p class="text-[11px] text-wood-light mb-1">${formatDateIndo(item.date)}</p>
+                  <h3 class="font-serif text-sm font-bold text-wood-dark group-hover:text-tapis-maroon line-clamp-2">${item.title}</h3>
+                </div>
+              </a>
+            `).join("")}
+          </div>
+        `;
+      }
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+      document.getElementById("menu-icon-open").classList.toggle("hidden");
+      document.getElementById("menu-icon-close").classList.toggle("hidden");
+    }
+    function openDirectWhatsApp() {
+      const text = "Tabik Pun! Halo Admin *Menangsi Heritage Craft*, saya ingin bertanya seputar berita Keratuan Menangsi.";
+      window.open(`https://wa.me/6281234567890?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+      loadAndRender();
+      window.addEventListener("scroll", () => {
+        const st = window.scrollY;
+        const dh = document.documentElement.scrollHeight - window.innerHeight;
+        document.getElementById("reading-progress").style.width = `${dh > 0 ? Math.min(100, (st / dh) * 100) : 0}%`;
+      }, { passive: true });
+      const obs = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("is-visible"); }), { threshold: 0.1 });
+      document.querySelectorAll(".reveal-on-scroll").forEach(el => obs.observe(el));
+    });
+  </script>
+</body>
+</html>
