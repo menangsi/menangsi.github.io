@@ -98,6 +98,12 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #5C3A21;
     }
+    @media (max-width: 1023px) {
+      #hero-slider-mobile-track img {
+        object-fit: cover;
+        object-position: center 20%;
+      }
+    }
   </style>
 </head>
 <body class="bg-ivory text-ink font-sans antialiased selection:bg-tapis-gold selection:text-white overflow-x-hidden">
@@ -283,16 +289,16 @@
 
       <!-- Spacer desktop + versi bulat mobile berbingkai emas & kontrol minimalis (selaras dengan PC) -->
       <div class="lg:col-span-4 flex flex-col items-center lg:items-end mt-2 lg:mt-0">
-        <div class="lg:hidden relative flex flex-col items-center gap-3">
-          <div class="relative p-1.5 rounded-full bg-gradient-to-tr from-tapis-maroon via-tapis-gold/80 to-tapis-light shadow-[0_18px_45px_rgba(0,0,0,0.55)]">
+        <div class="lg:hidden w-full max-w-md flex flex-col items-center gap-3">
+          <div class="relative w-full p-1.5 rounded-2xl bg-gradient-to-tr from-tapis-maroon via-tapis-gold/80 to-tapis-light shadow-[0_18px_45px_rgba(0,0,0,0.55)]">
             <div
               id="hero-slider-mobile"
-              class="relative w-60 h-60 sm:w-72 sm:h-72 rounded-full overflow-hidden bg-wood-dark ring-2 ring-[#140A08]/70"
+              class="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-wood-dark ring-2 ring-[#140A08]/70"
               onmouseenter="pauseHeroSlider(true)"
               onmouseleave="pauseHeroSlider(false)"
             >
               <div id="hero-slider-mobile-track" class="flex h-full transition-transform duration-700 ease-out"></div>
-              <div class="pointer-events-none absolute inset-0 rounded-full ring-1 ring-inset ring-white/15"></div>
+              <div class="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-inset ring-white/15"></div>
             </div>
           </div>
 
