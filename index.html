@@ -179,7 +179,7 @@
        2. HERO SECTION (LATAR BELAKANG MOTIF TAPIS LAMPUNG BERTINGKAT)
        ===================================================================== -->
   <!-- GANTI DENGAN FILE MOTIF ANDA: cb3ba79e-c341-4e24-a0e2-e7a64183a9f3.jpg (Atur opacity pada lapisan gambar/overlay jika ingin motif lebih menonjol atau lebih lembut) -->
-  <section id="beranda" class="relative overflow-hidden tapis-stepped-pattern text-ivory">
+  <section id="beranda" class="relative overflow-hidden tapis-stepped-pattern text-ivory min-h-[540px] lg:min-h-[600px] flex items-center">
     <!-- Lapisan Motif Gambar File Lokal/Unggahan dengan opacity lembut agar motif tetap terlihat tanpa menabrak teks -->
     <div
       aria-hidden="true"
@@ -190,15 +190,48 @@
     <!-- Lapisan Gradasi Gelap Multi-Stop (Espresso Pekat, Obsidian, & Marun Gelap) untuk Kejelasan Maksimal -->
     <div
       aria-hidden="true"
-      class="absolute inset-0 bg-gradient-to-r from-[#140A08]/95 via-[#220E0C]/85 to-[#160B09]/78 pointer-events-none"
+      class="absolute inset-0 bg-gradient-to-r from-[#140A08]/90 via-[#1E0D0A]/72 to-[#140A08]/45 pointer-events-none"
     ></div>
     <div
       aria-hidden="true"
-      class="absolute inset-0 bg-gradient-to-b from-[#120807]/60 via-transparent to-[#120807]/90 pointer-events-none"
+      class="absolute inset-0 bg-gradient-to-b from-[#120807]/55 via-transparent to-[#120807]/90 pointer-events-none"
     ></div>
 
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
-      <div class="max-w-3xl">
+    <!-- Slider Foto Bulat Presisi di Sisi Kanan -->
+    <div
+      id="hero-slider"
+      aria-label="Galeri Foto Unggulan Hero"
+      onmouseenter="pauseHeroSlider(true)"
+      onmouseleave="pauseHeroSlider(false)"
+      class="hidden lg:block absolute top-1/2 -translate-y-1/2 -right-[155px] xl:-right-[130px] w-[580px] xl:w-[660px] h-[580px] xl:h-[660px] rounded-full overflow-hidden z-[5] ring-2 ring-tapis-gold/65 shadow-[0_24px_70px_rgba(0,0,0,0.45)] bg-wood-dark"
+    >
+      <div id="hero-slider-track" class="flex h-full transition-transform duration-700 ease-out"></div>
+
+      <!-- Kontrol minimalis di bagian bawah area lingkaran -->
+      <div class="absolute bottom-7 left-[44%] -translate-x-1/2 z-10 flex items-center gap-2 bg-[#140A08]/80 backdrop-blur-xs px-3 py-1.5 rounded-full border border-tapis-gold/45 shadow-md">
+        <button
+          type="button"
+          onclick="moveHeroSlide(-1)"
+          aria-label="Foto hero sebelumnya"
+          class="w-7 h-7 rounded-full bg-[#140A08]/90 hover:bg-tapis-maroon text-ivory border border-tapis-gold/40 flex items-center justify-center transition-colors cursor-pointer"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        <div id="hero-slider-dots" class="flex items-center gap-1.5 px-1"></div>
+        <button
+          type="button"
+          onclick="moveHeroSlide(1)"
+          aria-label="Foto hero berikutnya"
+          class="w-7 h-7 rounded-full bg-[#140A08]/90 hover:bg-tapis-maroon text-ivory border border-tapis-gold/40 flex items-center justify-center transition-colors cursor-pointer"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-8 max-w-2xl pr-2">
         <!-- Badge Asal Daerah -->
         <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#140A08]/85 border border-tapis-gold/55 text-tapis-light text-xs sm:text-sm font-medium mb-5 shadow-xs">
           <span class="w-2 h-2 rounded-full bg-tapis-gold animate-pulse"></span>
@@ -206,27 +239,27 @@
         </div>
 
         <!-- Judul Utama -->
-        <h1 class="font-serif text-3xl sm:text-5xl lg:text-[54px] font-bold leading-[1.15] text-white mb-5 hero-text-shadow">
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-[48px] font-bold leading-[1.15] text-white mb-5 hero-text-shadow">
           Menenun Warisan Leluhur dalam Setiap Karya Kriya
         </h1>
 
         <!-- Sub-judul Persuasif -->
-        <p class="text-sm sm:text-lg text-ivory/95 leading-relaxed mb-7 max-w-2xl hero-text-shadow">
+        <p class="text-sm sm:text-base text-ivory/95 leading-relaxed mb-7 max-w-2xl hero-text-shadow">
           Menghadirkan keanggunan kriya tangan autentik dari masyarakat adat Keratuan Menangsi, Lampung Selatan. Setiap sulaman benang emas tapis, anyaman bambu, dan ukiran kayu dibuat penuh ketelitian untuk melestarikan budaya serta menyejahterakan pengrajin lokal.
         </p>
 
         <!-- Tombol Aksi Utama -->
-        <div class="flex flex-wrap items-center gap-3.5 sm:gap-4">
-          <a href="#katalog" class="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 rounded-xl bg-tapis-gold hover:bg-tapis-light text-wood-dark font-bold text-sm sm:text-base shadow-lg transition-all">
+        <div class="flex flex-wrap lg:flex-nowrap items-center gap-2.5">
+          <a href="#katalog" class="inline-flex items-center justify-center gap-1.5 px-4 sm:px-5 py-3.5 rounded-xl bg-tapis-gold hover:bg-tapis-light text-wood-dark font-bold text-xs sm:text-sm whitespace-nowrap shrink-0 shadow-lg transition-all">
             <span>Lihat Koleksi Produk</span>
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </a>
-          <a href="sejarah.html" class="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 rounded-xl bg-[#140A08]/80 hover:bg-[#140A08] border border-tapis-gold/55 text-white font-semibold text-sm sm:text-base backdrop-blur-xs transition-all">
+          <a href="sejarah.html" class="inline-flex items-center justify-center px-4 sm:px-5 py-3.5 rounded-xl bg-[#140A08]/80 hover:bg-[#140A08] border border-tapis-gold/55 text-white font-semibold text-xs sm:text-sm whitespace-nowrap shrink-0 backdrop-blur-xs transition-all">
             <span>Kisah &amp; Sejarah Keratuan</span>
           </a>
-          <a href="berita.html" class="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 rounded-xl bg-tapis-maroon/90 hover:bg-tapis-maroonDark border border-tapis-gold/55 text-white font-semibold text-sm sm:text-base backdrop-blur-xs transition-all">
+          <a href="berita.html" class="inline-flex items-center justify-center px-4 sm:px-5 py-3.5 rounded-xl bg-tapis-maroon/90 hover:bg-tapis-maroonDark border border-tapis-gold/55 text-white font-semibold text-xs sm:text-sm whitespace-nowrap shrink-0 backdrop-blur-xs transition-all">
             <span>Berita Keratuan</span>
           </a>
         </div>
@@ -246,6 +279,44 @@
             <p class="text-xs sm:text-sm text-ivory/85 mt-1">Lampung Selatan</p>
           </div>
         </div>
+      </div>
+
+      <!-- Spacer desktop + versi bulat mobile berbingkai emas & kontrol minimalis (selaras dengan PC) -->
+      <div class="lg:col-span-4 flex flex-col items-center lg:items-end mt-2 lg:mt-0">
+        <div class="lg:hidden relative flex flex-col items-center gap-3">
+          <div class="relative p-1.5 rounded-full bg-gradient-to-tr from-tapis-maroon via-tapis-gold/80 to-tapis-light shadow-[0_18px_45px_rgba(0,0,0,0.55)]">
+            <div
+              id="hero-slider-mobile"
+              class="relative w-60 h-60 sm:w-72 sm:h-72 rounded-full overflow-hidden bg-wood-dark ring-2 ring-[#140A08]/70"
+              onmouseenter="pauseHeroSlider(true)"
+              onmouseleave="pauseHeroSlider(false)"
+            >
+              <div id="hero-slider-mobile-track" class="flex h-full transition-transform duration-700 ease-out"></div>
+              <div class="pointer-events-none absolute inset-0 rounded-full ring-1 ring-inset ring-white/15"></div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 bg-[#140A08]/85 backdrop-blur-xs px-3 py-1.5 rounded-full border border-tapis-gold/45 shadow-md">
+            <button
+              type="button"
+              onclick="moveHeroSlide(-1)"
+              aria-label="Foto hero sebelumnya"
+              class="w-7 h-7 rounded-full bg-[#140A08]/90 hover:bg-tapis-maroon text-ivory border border-tapis-gold/40 flex items-center justify-center transition-colors cursor-pointer"
+            >
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            <div id="hero-slider-mobile-dots" class="flex items-center gap-1.5 px-1"></div>
+            <button
+              type="button"
+              onclick="moveHeroSlide(1)"
+              aria-label="Foto hero berikutnya"
+              class="w-7 h-7 rounded-full bg-[#140A08]/90 hover:bg-tapis-maroon text-ivory border border-tapis-gold/40 flex items-center justify-center transition-colors cursor-pointer"
+            >
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
       </div>
     </div>
   </section>
@@ -435,7 +506,7 @@
       <div id="empty-product-state" class="hidden text-center py-16 bg-ivory rounded-2xl border border-wood/15">
         <p class="font-serif text-xl font-bold text-wood-dark mb-2">Produk Tidak Ditemukan</p>
         <p class="text-sm text-ink/75 mb-4">Coba gunakan kata kunci lain atau pilih kategori "Semua".</p>
-        <button onclick="resetFilters()" class="px-5 py-2.5 rounded-xl bg-wood text-white text-sm font-semibold hover:bg-wood-dark transition-colors">
+        <button onclick="resetFilters()" class="px-5 py-2.5 rounded-xl bg-wood text-white text-sm font-semibold hover:bg-wood-dark transition-colors cursor-pointer">
           Tampilkan Semua Produk
         </button>
       </div>
@@ -682,7 +753,7 @@
       <!-- Header Modal -->
       <div class="flex items-center justify-between px-6 py-4 bg-sand border-b border-wood/15">
         <span id="modal-category" class="px-3 py-1 rounded-full bg-tapis-maroon text-white text-xs font-semibold">Kategori</span>
-        <button onclick="closeProductModal()" aria-label="Tutup Detail Produk" class="p-2 rounded-lg hover:bg-wood/10 text-wood-dark">
+        <button onclick="closeProductModal()" aria-label="Tutup Detail Produk" class="p-2 rounded-lg hover:bg-wood/10 text-wood-dark cursor-pointer">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
           </svg>
@@ -724,11 +795,11 @@
           <!-- Pemilih Jumlah & Tombol Tambah Keranjang -->
           <div class="pt-4 border-t border-wood/15 flex items-center gap-3">
             <div class="flex items-center border border-wood/25 rounded-xl bg-white">
-              <button onclick="changeModalQty(-1)" class="px-3.5 py-2.5 text-wood-dark font-bold hover:bg-sand rounded-l-xl">-</button>
+              <button onclick="changeModalQty(-1)" class="px-3.5 py-2.5 text-wood-dark font-bold hover:bg-sand rounded-l-xl cursor-pointer">-</button>
               <span id="modal-qty" class="px-4 py-2.5 font-bold text-sm">1</span>
-              <button onclick="changeModalQty(1)" class="px-3.5 py-2.5 text-wood-dark font-bold hover:bg-sand rounded-r-xl">+</button>
+              <button onclick="changeModalQty(1)" class="px-3.5 py-2.5 text-wood-dark font-bold hover:bg-sand rounded-r-xl cursor-pointer">+</button>
             </div>
-            <button id="modal-add-btn" class="flex-1 py-3 px-5 rounded-xl bg-tapis-maroon hover:bg-tapis-maroonDark text-white font-bold text-sm shadow-md transition-all">
+            <button id="modal-add-btn" class="flex-1 py-3 px-5 rounded-xl bg-tapis-maroon hover:bg-tapis-maroonDark text-white font-bold text-sm shadow-md transition-all cursor-pointer">
               + Masukkan Keranjang
             </button>
           </div>
@@ -749,7 +820,7 @@
         <h3 class="font-serif text-lg font-bold text-tapis-light">Keranjang Pesanan</h3>
         <p class="text-xs text-ivory/75">Checkout langsung terhubung ke WhatsApp pengrajin</p>
       </div>
-      <button onclick="toggleCart(false)" aria-label="Tutup Keranjang" class="p-2 rounded-lg hover:bg-white/10 text-ivory">
+      <button onclick="toggleCart(false)" aria-label="Tutup Keranjang" class="p-2 rounded-lg hover:bg-white/10 text-ivory cursor-pointer">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
         </svg>
@@ -763,7 +834,7 @@
       <div>
         <div class="flex items-center justify-between mb-3">
           <h4 class="text-xs font-bold uppercase tracking-wider text-wood-dark">Daftar Produk Dipilih</h4>
-          <button id="clear-cart-btn" onclick="clearCart()" class="hidden text-xs text-tapis-maroon hover:underline font-medium">Kosongkan</button>
+          <button id="clear-cart-btn" onclick="clearCart()" class="hidden text-xs text-tapis-maroon hover:underline font-medium cursor-pointer">Kosongkan</button>
         </div>
 
         <div id="cart-items-container" class="space-y-3">
@@ -811,7 +882,7 @@
         <!-- Kotak Peringatan Validasi -->
         <p id="form-error-msg" class="hidden text-xs text-red-700 bg-red-100 p-2.5 rounded-lg font-medium"></p>
 
-        <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-lg flex items-center justify-center gap-2 transition-all">
+        <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-lg flex items-center justify-center gap-2 transition-all cursor-pointer">
           <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
           <span>Pesan Sekarang via WhatsApp</span>
         </button>
@@ -864,7 +935,19 @@
 
       // 6. LINK CSV GOOGLE SHEETS (SLIDER FOTO BAGIAN TENTANG KAMI):
       //    Buat tab/sheet baru (misal: "tentang_slider"), publikasikan sebagai CSV (.csv), lalu tempel URL-nya di sini.
-      aboutSliderCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ_d1ySkttabSG2M9dUjSvXH9N61KrH7SJ2odm88DfQAB2O0NLRclZfMwh6_BlpwzRMN7b1Zjckv_D9/pub?gid=0&single=true&output=csv"
+      aboutSliderCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ_d1ySkttabSG2M9dUjSvXH9N61KrH7SJ2odm88DfQAB2O0NLRclZfMwh6_BlpwzRMN7b1Zjckv_D9/pub?gid=0&single=true&output=csv",
+
+      // 7. LINK CSV GOOGLE SHEETS (FOTO HERO MURNI - TANPA TEKS)
+      heroSliderCsvUrl: "",
+
+      // 8. WATERMARK OTOMATIS CLOUDINARY (UNTUK FOTO PRODUK DARI GOOGLE SHEETS)
+      cloudinaryWatermark: {
+        enabled: true,
+        logoPublicId: "menangsi-logo",
+        width: 360,
+        gravity: "center",
+        opacity: 40
+      }
     };
 
     /**
@@ -1012,6 +1095,26 @@
       return result;
     }
 
+    function applyCloudinaryWatermark(url) {
+      const raw = String(url || "").trim();
+      const cfg = STORE_CONFIG.cloudinaryWatermark || {};
+      if (!cfg.enabled || !raw.includes("/image/upload/")) return raw;
+
+      const logoId = String(cfg.logoPublicId || "").trim();
+      if (!logoId) return raw;
+
+      const width = Number(cfg.width) || 360;
+      const gravity = String(cfg.gravity || "center").trim();
+      const opacity = Number(cfg.opacity) || 40;
+      const layer = `l_${logoId},w_${width},g_${gravity},o_${opacity}`;
+
+      if (raw.includes(`/image/upload/l_${logoId}`) || raw.includes(`l_${logoId},`)) {
+        return raw;
+      }
+
+      return raw.replace("/image/upload/", `/image/upload/${layer}/`);
+    }
+
     function parseProductsCsv(csvText) {
       const lines = csvText
         .replace(/\r\n/g, "\n")
@@ -1038,7 +1141,7 @@
           name: item.name,
           category: item.category || "Kain Tapis & Tenun",
           price: Number.isFinite(priceNum) ? priceNum : 0,
-          image: item.image || "",
+          image: applyCloudinaryWatermark(item.image || ""),
           dimensions: item.dimensions || "-",
           material: item.material || "-",
           philosophy: item.philosophy || "",
@@ -1268,12 +1371,13 @@
       }
 
       if (mpBox) {
+        const isSafeUrl = (u) => /^https?:\/\//i.test(String(u || "").trim());
         const links = [];
-        if (product.shopee_url) {
-          links.push(`<a href="${product.shopee_url}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold transition-colors">Beli di Shopee</a>`);
+        if (isSafeUrl(product.shopee_url)) {
+          links.push(`<a href="${escapeAttr(product.shopee_url.trim())}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold transition-colors">Beli di Shopee</a>`);
         }
-        if (product.tokopedia_url) {
-          links.push(`<a href="${product.tokopedia_url}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition-colors">Beli di Tokopedia</a>`);
+        if (isSafeUrl(product.tokopedia_url)) {
+          links.push(`<a href="${escapeAttr(product.tokopedia_url.trim())}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition-colors">Beli di Tokopedia</a>`);
         }
         mpBox.innerHTML = links.join("");
         mpBox.classList.toggle("hidden", links.length === 0);
@@ -1373,7 +1477,7 @@
           <div class="text-center py-10 px-4 bg-sand/60 rounded-2xl border border-wood/10">
             <p class="font-serif text-base font-bold text-wood-dark mb-1">Keranjang Masih Kosong</p>
             <p class="text-xs text-ink/70 mb-4">Silakan pilih karya kerajinan tangan Keratuan Menangsi dari katalog kami.</p>
-            <button onclick="toggleCart(false)" class="px-4 py-2 rounded-xl bg-wood text-white text-xs font-semibold hover:bg-wood-dark">
+            <button onclick="toggleCart(false)" class="px-4 py-2 rounded-xl bg-wood text-white text-xs font-semibold hover:bg-wood-dark cursor-pointer">
               Lihat Katalog Produk
             </button>
           </div>
@@ -1407,11 +1511,11 @@
               
               <div class="flex items-center justify-between mt-2">
                 <div class="inline-flex items-center border border-wood/20 rounded-lg bg-ivory">
-                  <button onclick="updateCartQty(${item.id}, -1)" class="px-2.5 py-0.5 text-xs font-bold text-wood-dark hover:bg-sand">-</button>
+                  <button onclick="updateCartQty(${item.id}, -1)" class="px-2.5 py-0.5 text-xs font-bold text-wood-dark hover:bg-sand cursor-pointer">-</button>
                   <span class="px-2.5 py-0.5 text-xs font-bold">${item.qty}</span>
-                  <button onclick="updateCartQty(${item.id}, 1)" class="px-2.5 py-0.5 text-xs font-bold text-wood-dark hover:bg-sand">+</button>
+                  <button onclick="updateCartQty(${item.id}, 1)" class="px-2.5 py-0.5 text-xs font-bold text-wood-dark hover:bg-sand cursor-pointer">+</button>
                 </div>
-                <button onclick="removeFromCart(${item.id})" class="text-[11px] text-red-700 hover:underline font-medium">
+                <button onclick="removeFromCart(${item.id})" class="text-[11px] text-red-700 hover:underline font-medium cursor-pointer">
                   Hapus
                 </button>
               </div>
@@ -1696,18 +1800,255 @@
 
     window.addEventListener("resize", () => {
       renderAboutSlider();
+      renderHeroSlider();
     });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        closeProductModal();
+        toggleCart(false);
+      }
+    });
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const productModal = document.getElementById("product-modal");
+      if (productModal) {
+        productModal.addEventListener("click", (event) => {
+          if (event.target === productModal) closeProductModal();
+        });
+      }
+    });
+
+    // =========================================================================
+    // SLIDER FOTO HERO (BAGIAN KANAN ATAS — OTOMATIS SINKRON DENGAN KATALOG/SHEET)
+    // =========================================================================
+    const HERO_SLIDES = [
+      {
+        tag: "Wastra Adat",
+        title: "Kain Tapis Jung Sarat Klasik",
+        desc: "Sulaman benang emas rapat karya tangan pengrajin Keratuan Menangsi.",
+        image: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1000&q=80"
+      },
+      {
+        tag: "Kriya Alam",
+        title: "Tas Selempang Anyaman Bambu & Tapis",
+        desc: "Perpaduan anyaman bambu pilihan dan aksen tapis asli Lampung.",
+        image: "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1000&q=80"
+      },
+      {
+        tag: "Cendera Mata",
+        title: "Miniatur Siger Kayu Jati Ukir",
+        desc: "Simbol kebesaran budaya Lampung untuk koleksi maupun hadiah resmi.",
+        image: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80"
+      }
+    ];
+    let heroSlideIndex = 0;
+    let heroSlideTimer = null;
+    let heroSlidePaused = false;
+
+    function syncHeroSlidesFromState() {
+      const candidates = (Array.isArray(ABOUT_SLIDES) && ABOUT_SLIDES.length ? ABOUT_SLIDES : [])
+        .map((s, i) => ({
+          tag: i === 0 ? "Warisan Keratuan" : "Kriya Autentik",
+          title: s.title || s.alt || `Karya Menangsi ${i + 1}`,
+          desc: s.desc || "Karya warga adat Keratuan Menangsi, Lampung Selatan.",
+          image: s.image
+        }))
+        .filter((s) => s.image);
+
+      if (candidates.length >= 2) {
+        HERO_SLIDES.length = 0;
+        HERO_SLIDES.push(...candidates.slice(0, 5));
+      } else if (Array.isArray(PRODUCTS) && PRODUCTS.length) {
+        const fromProd = PRODUCTS.filter((p) => p.image).slice(0, 4).map((p) => ({
+          tag: p.category || "Katalog Unggulan",
+          title: p.name,
+          desc: p.dimensions || "Karya tangan asli Keratuan Menangsi.",
+          image: p.image
+        }));
+        if (fromProd.length) {
+          HERO_SLIDES.length = 0;
+          HERO_SLIDES.push(...fromProd);
+        }
+      }
+      renderHeroSliderDom();
+    }
+
+    function renderHeroSliderDom() {
+      const tracks = [
+        document.getElementById("hero-slider-track"),
+        document.getElementById("hero-slider-mobile-track")
+      ].filter(Boolean);
+      const dots = document.getElementById("hero-slider-dots");
+      if (!tracks.length || !HERO_SLIDES.length) return;
+
+      const slideHtml = HERO_SLIDES.map((slide) => {
+        const safeImg = escapeAttr(slide.image);
+        const safeTitle = escapeAttr(slide.title);
+        const fallback = encodeURIComponent(slide.title || "Menangsi Heritage Craft");
+        return `
+          <div class="relative w-full min-w-full max-w-full h-full flex-none shrink-0 overflow-hidden">
+            <img
+              src="${safeImg}"
+              alt="${safeTitle}"
+              onerror="this.src='https://placehold.co/900x1000/2B1610/E7C15A?text=${fallback}'"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+        `;
+      }).join("");
+
+      tracks.forEach((track) => {
+        track.innerHTML = slideHtml;
+      });
+
+      const dotContainers = [
+        document.getElementById("hero-slider-dots"),
+        document.getElementById("hero-slider-mobile-dots")
+      ].filter(Boolean);
+      dotContainers.forEach((container) => {
+        container.innerHTML = HERO_SLIDES.map((_, idx) => `
+          <button
+            type="button"
+            onclick="goToHeroSlide(${idx})"
+            aria-label="Slide hero ${idx + 1}"
+            class="hero-dot w-2.5 h-2.5 rounded-full bg-ivory/45 hover:bg-ivory/85 transition-all cursor-pointer"
+          ></button>
+        `).join("");
+      });
+
+      heroSlideIndex = 0;
+      renderHeroSlider();
+    }
+
+    function renderHeroSlider() {
+      const pairs = [
+        { slider: document.getElementById("hero-slider"), track: document.getElementById("hero-slider-track") },
+        { slider: document.getElementById("hero-slider-mobile"), track: document.getElementById("hero-slider-mobile-track") }
+      ].filter((p) => p.track);
+      const dots = document.querySelectorAll(".hero-dot");
+      if (!pairs.length || !HERO_SLIDES.length) return;
+
+      pairs.forEach(({ slider, track }) => {
+        const slideWidth = slider ? slider.clientWidth : track.parentElement?.clientWidth || 0;
+        Array.from(track.children).forEach((child) => {
+          child.style.flex = "0 0 100%";
+          child.style.width = slideWidth ? `${slideWidth}px` : "100%";
+          child.style.minWidth = slideWidth ? `${slideWidth}px` : "100%";
+          child.style.maxWidth = slideWidth ? `${slideWidth}px` : "100%";
+        });
+        track.style.transform = `translate3d(-${heroSlideIndex * 100}%, 0, 0)`;
+      });
+
+      const dotContainers = [
+        document.getElementById("hero-slider-dots"),
+        document.getElementById("hero-slider-mobile-dots")
+      ].filter(Boolean);
+      dotContainers.forEach((container) => {
+        container.querySelectorAll(".hero-dot").forEach((dot, idx) => {
+          dot.className = idx === heroSlideIndex
+            ? "hero-dot w-5 h-2.5 rounded-full bg-tapis-gold transition-all cursor-pointer"
+            : "hero-dot w-2.5 h-2.5 rounded-full bg-ivory/45 hover:bg-ivory/85 transition-all cursor-pointer";
+        });
+      });
+    }
+
+    function goToHeroSlide(index) {
+      if (!HERO_SLIDES.length) return;
+      heroSlideIndex = (index + HERO_SLIDES.length) % HERO_SLIDES.length;
+      renderHeroSlider();
+    }
+
+    function moveHeroSlide(delta) {
+      goToHeroSlide(heroSlideIndex + delta);
+    }
+
+    function pauseHeroSlider(paused) {
+      heroSlidePaused = paused;
+    }
+
+    function startHeroSlider() {
+      if (heroSlideTimer) clearInterval(heroSlideTimer);
+      heroSlideTimer = setInterval(() => {
+        if (!heroSlidePaused && HERO_SLIDES.length > 1) {
+          goToHeroSlide(heroSlideIndex + 1);
+        }
+      }, 4500);
+    }
+
+    function parsePureHeroSlidesCsv(csvText) {
+      const matrix = parseCsvRows(csvText);
+      if (matrix.length < 2) return [];
+      const headers = matrix[0].map((h) => h.toLowerCase().trim());
+      const slides = [];
+      for (let i = 1; i < matrix.length; i++) {
+        const cols = matrix[i];
+        const obj = {};
+        headers.forEach((h, idx) => { obj[h] = cols[idx] ?? ""; });
+        const status = (obj.status || "publish").toLowerCase().trim();
+        if (status === "draft" || status === "hidden" || status === "nonaktif") continue;
+        const image = (obj.image || obj.foto || obj.url || "").trim();
+        if (!image) continue;
+        const orderNum = Number(obj.order || obj.urutan || i);
+        slides.push({
+          order: Number.isFinite(orderNum) ? orderNum : i,
+          tag: "Kriya Autentik",
+          title: `Karya Menangsi ${i}`,
+          desc: "",
+          image
+        });
+      }
+      return slides.sort((a, b) => a.order - b.order);
+    }
+
+    async function loadHeroSliderFromSheets() {
+      const url = (STORE_CONFIG.heroSliderCsvUrl || "").trim();
+      if (!url || !url.startsWith("http")) return false;
+      try {
+        const cacheBuster = url.includes("?") ? "&" : "?";
+        const res = await fetch(`${url}${cacheBuster}_t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const csvText = await res.text();
+        const loaded = parsePureHeroSlidesCsv(csvText);
+        if (loaded.length > 0) {
+          HERO_SLIDES.length = 0;
+          HERO_SLIDES.push(...loaded);
+          renderHeroSliderDom();
+          startHeroSlider();
+          return true;
+        }
+      } catch (err) {
+        console.warn("Gagal memuat foto hero dari Google Sheets, memakai fallback:", err);
+      }
+      return false;
+    }
 
     // Jalankan Inisialisasi Saat Halaman Dimuat
     document.addEventListener("DOMContentLoaded", () => {
+      renderHeroSliderDom();
+      startHeroSlider();
       renderAboutSliderDom();
       startAboutSlider();
-      loadAboutSliderFromSheets();
+      const hasDedicatedHeroCsv = Boolean((STORE_CONFIG.heroSliderCsvUrl || "").trim());
+      if (hasDedicatedHeroCsv) {
+        loadHeroSliderFromSheets();
+      }
+      loadAboutSliderFromSheets().then(() => {
+        if (!hasDedicatedHeroCsv) {
+          syncHeroSlidesFromState();
+          startHeroSlider();
+        }
+      });
       initStoreConfig();
       renderCategoryFilters();
       renderProducts();
       renderCart();
-      loadProductsFromSheets();
+      loadProductsFromSheets().then(() => {
+        if (!hasDedicatedHeroCsv && !STORE_CONFIG.aboutSliderCsvUrl) {
+          syncHeroSlidesFromState();
+          startHeroSlider();
+        }
+      });
     });
   </script>
 </body>
